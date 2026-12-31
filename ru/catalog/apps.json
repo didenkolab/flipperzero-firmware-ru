@@ -105,8 +105,8 @@
   },
   "applications/main/gpio/views/gpio_usb_uart.c": {
     "B.": "Б",
-    "Baud: %lu": "Бод: %lu",
-    "Baud: ????": "Бод: ????",
+    "Baud: %lu": "%lu бод",
+    "Baud: ????": "???? бод",
     "COM PORT:%u": "Порт COM:%u",
     "Config": "Настр.",
     "KiB.": "КиБ",
