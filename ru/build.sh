@@ -25,6 +25,7 @@ export PYTHONDONTWRITEBYTECODE=1
 python3 "$here/test_catalog.py"
 python3 "$here/localize.py" --report "$out/translation.json"
 python3 "$here/fonts/test_fonts.py"
+python3 "$here/labels.py"
 git diff --check
 ./fbt -j"${FBT_JOBS:-4}" TARGET_HW=7 DEBUG=0 COMPACT=1 updater_package
 
@@ -32,11 +33,15 @@ git diff --check
 (
     set +u
     set --
+    # shellcheck source=/dev/null
     source scripts/toolchain/fbtenv.sh
     GITHUB_OUTPUT="$out/size.txt" python3 scripts/fwsize.py free build/f7-firmware-C/firmware.elf
 )
 free=$(sed -n 's/^free_flash=//p' "$out/size.txt")
-[[ "$free" =~ ^[0-9]+$ ]] && (( free >= 8192 )) || { echo "Insufficient flash: $free" >&2; exit 1; }
+if ! [[ "$free" =~ ^[0-9]+$ ]] || (( free < 8192 )); then
+    echo "Insufficient flash: $free" >&2
+    exit 1
+fi
 
 package="flipper-z-f7-update-$DIST_SUFFIX.tgz"
 python3 "$here/verify.py" "dist/f7-C/$package" --version "$tag-ru" --built

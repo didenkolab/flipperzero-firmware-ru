@@ -41,6 +41,10 @@ class TestCatalog(unittest.TestCase):
                 self.run_translation(source, {"File": "Файл"})
 
     def test_count_changes(self):
+        with self.assertRaises(ValueError):
+            self.run_translation(
+                'persist("Save")', {"Save": "Сохранить"}, 'view("Save")'
+            )
         for source in ('view("New")', 'view("Save"); view("Save")'):
             with self.assertRaises(ValueError):
                 self.run_translation(source, {"Save": "Сохранить"}, 'view("Save")')

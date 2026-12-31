@@ -93,10 +93,19 @@ def candidate_counts(source):
 def translate(source, entries, file, reference):
     found = Counter()
     baseline = Counter()
+    contexts = Counter()
+
+    def context(text, token):
+        start = text.rfind("\n", 0, token.start()) + 1
+        end = text.find("\n", token.end())
+        line = text[start : end if end != -1 else None]
+        return " ".join(line.split())
+
     for token in TOKEN.finditer(reference):
         key = selector(reference, token, entries)
         if key in entries:
             baseline[key] += 1
+            contexts[context(reference, token)] += 1
 
     def replace(token):
         key = selector(source, token, entries)
@@ -105,6 +114,10 @@ def translate(source, entries, file, reference):
         line = source[source.rfind("\n", 0, token.start()) + 1 : token.start()]
         if RISK.search(line) or re.match(r"\s*#\s*(include|define\s+TAG\b)", line):
             raise ValueError(f"{file}: unsafe context for {key!r}: {line}")
+        location = context(source, token)
+        if not contexts[location]:
+            raise ValueError(f"{file}: review changed display context: {location}")
+        contexts[location] -= 1
         found[key] += 1
         return '"' + entries[key] + '"'
 
