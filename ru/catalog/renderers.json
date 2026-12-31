@@ -1,0 +1,49 @@
+{
+  "lib/ibutton/protocols/dallas/dallas_common.c": {
+    "%s: %zu %sbit\\n": "%s: %zu %sбит\\n",
+    "\\e#CRC Error\\e#\\n": "\\e#Ошибка CRC\\e#\\n",
+    "\\nExpected CRC: \\e!%02X\\e!": "\\nОжидался CRC: \\e!%02X\\e!",
+    "\\nFamily Code: %02X\\n": "\\nКод семейства: %02X\\n"
+  },
+  "lib/ibutton/protocols/dallas/protocol_ds1971.c": {
+    "\\e#Memory Data\\n--------------------\\n": "\\e#Содержимое памяти\\n--------------------\\n"
+  },
+  "lib/ibutton/protocols/dallas/protocol_ds1990.c": {
+    "\\nFamily Code: %02X\\n": "\\nКод семейства: %02X\\n"
+  },
+  "lib/ibutton/protocols/dallas/protocol_ds1992.c": {
+    "\\e#Memory Data\\n--------------------\\n": "\\e#Содержимое памяти\\n--------------------\\n"
+  },
+  "lib/ibutton/protocols/dallas/protocol_ds1996.c": {
+    "\\e#Memory Data\\n--------------------\\n": "\\e#Содержимое памяти\\n--------------------\\n"
+  },
+  "lib/lfrfid/protocols/protocol_awid.c": {
+    "@207:Card: %hu": "Карта: %hu",
+    "Format: %hhu": "Формат: %hhu",
+    "\\nData: Unknown": "\\nДанные неизвестны"
+  },
+  "lib/lfrfid/protocols/protocol_fdx_b.c": {
+    "@360:Unknown": "нет",
+    "Country: %hu %s; Temp.: ": "Код: %hu %s, темп.: "
+  },
+  "lib/lfrfid/protocols/protocol_gallagher.c": {
+    "Card: %lu": "Карта: %lu"
+  },
+  "lib/lfrfid/protocols/protocol_indala26.c": {
+    "Card: %u": "Карта: %u"
+  },
+  "lib/lfrfid/protocols/protocol_io_prox_xsf.c": {
+    "@252:Card: %hu": "Карта: %hu"
+  },
+  "lib/lfrfid/protocols/protocol_keri.c": {
+    "@226:Internal ID: %lu\\n": "Внутр. ID: %lu\\n",
+    "FC: %lu; Card: %lu": "FC: %lu, карта: %lu"
+  },
+  "lib/lfrfid/protocols/protocol_nexwatch.c": {
+    "Mode: %hhu; Type: %s": "Режим: %hhu, тип: %s"
+  },
+  "lib/lfrfid/protocols/protocol_paradox.c": {
+    "@201:\\nCRC Mismatch, Invalid Card!": "\\nОшибка CRC карты!",
+    "FC: %hhu; Card: %hu": "FC: %hhu, карта: %hu"
+  }
+}

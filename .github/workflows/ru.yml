@@ -1,0 +1,116 @@
+name: Русская прошивка Flipper Zero
+
+on:
+  schedule:
+    - cron: '17 4,16 * * *'
+  workflow_dispatch:
+  push:
+    branches: [ru]
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: flipper-ru-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  UPSTREAM: flipperdevices/flipperzero-firmware
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/ru'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      tag: ${{ steps.latest.outputs.tag }}
+      commit: ${{ steps.latest.outputs.commit }}
+      artifact: ${{ steps.latest.outputs.artifact }}
+      build: ${{ steps.latest.outputs.build }}
+    steps:
+      - name: Проверить последний стабильный релиз и готовые сборки
+        id: latest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag=$(gh api "repos/$UPSTREAM/releases/latest" --jq '
+            select(.draft == false and .prerelease == false and .published_at != null)
+            | .tag_name')
+          [[ "$tag" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || {
+            echo "::error::Не удалось определить стабильную версию"
+            exit 1
+          }
+
+          # An annotated tag has two entries. Use the commit, not the tag object.
+          ref="refs/tags/$tag"
+          commit=$(git ls-remote --exit-code --tags "https://github.com/$UPSTREAM.git" \
+            "$ref" "$ref^{}" | awk -v ref="$ref" '
+              $2 == ref { direct = $1 }
+              $2 == ref "^{}" { peeled = $1 }
+              END { print (peeled ? peeled : direct) }')
+          [[ "$commit" =~ ^[0-9a-f]{40}$ ]] || {
+            echo "::error::Тег $tag не указывает на известный коммит"
+            exit 1
+          }
+
+          artifact="flipper-z-f7-update-$tag-ru-$commit-$GITHUB_SHA"
+          build=true
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            found=$(gh api --method GET "repos/$GITHUB_REPOSITORY/actions/artifacts" \
+              -f name="$artifact" -F per_page=100 | jq -r \
+                --arg name "$artifact" --arg sha "$GITHUB_SHA" --arg id "$GITHUB_REPOSITORY_ID" '
+                any(.artifacts[];
+                  .name == $name and .expired == false and .size_in_bytes > 0 and
+                  .workflow_run.head_sha == $sha and
+                  (.workflow_run.head_repository_id | tostring) == $id)')
+            if [[ "$found" == true ]]; then
+              build=false
+              echo "Для версии $tag и текущего перевода сборка уже есть."
+            fi
+          fi
+          {
+            echo "tag=$tag"
+            echo "commit=$commit"
+            echo "artifact=$artifact"
+            echo "build=$build"
+          } >> "$GITHUB_OUTPUT"
+
+  firmware:
+    needs: release
+    if: needs.release.outputs.build == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      TAG: ${{ needs.release.outputs.tag }}
+      COMMIT: ${{ needs.release.outputs.commit }}
+    steps:
+      - name: Получить перевод
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+          submodules: false
+
+      - name: Проверить исходный код и собрать прошивку
+        shell: bash
+        run: |
+          set -euo pipefail
+          firmware="$RUNNER_TEMP/firmware"
+          git clone --depth 1 --branch "$TAG" --recurse-submodules --jobs 4 \
+            "https://github.com/$UPSTREAM.git" "$firmware"
+          [[ "$(git -C "$firmware" rev-parse HEAD)" == "$COMMIT" ]] || {
+            echo "::error::Исходный код не соответствует тегу $TAG"
+            exit 1
+          }
+          bash ru/build.sh "$firmware" "$TAG" "$GITHUB_WORKSPACE/out"
+          test -s "$GITHUB_WORKSPACE/out/flipper-z-f7-update-$TAG-ru.tgz"
+
+      - name: Сохранить пакет обновления и отчёты
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: ${{ needs.release.outputs.artifact }}
+          path: out/
+          if-no-files-found: error
+          retention-days: 90

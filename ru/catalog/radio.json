@@ -1,0 +1,1019 @@
+{
+  "applications/main/ibutton/ibutton.c": {
+    "Cannot create\\napp folder": "Сбой создания\\nпапки",
+    "Cannot load\\nkey file": "Ошибка чтения\\nфайла ключа",
+    "Cannot save\\nkey file": "Ошибка записи\\nфайла ключа"
+  },
+  "applications/main/ibutton/scenes/ibutton_scene_add_value.c": {
+    "Enter the key": "Введите ключ"
+  },
+  "applications/main/ibutton/scenes/ibutton_scene_delete_confirm.c": {
+    "Back": "Назад",
+    "Cannot delete\\nkey file": "Сбой удаления\\nфайла ключа",
+    "Delete": "Удалить",
+    "\\e#Delete %s?\\e#\\n": "\\e#Удалить %s?\\e#\\n"
+  },
+  "applications/main/ibutton/scenes/ibutton_scene_delete_success.c": {
+    "Deleted": "Удалено"
+  },
+  "applications/main/ibutton/scenes/ibutton_scene_emulate.c": {
+    "Emulating": "Эмуляция",
+    "Unsaved\\n%s": "Не сохранено\\n%s"
+  },
+  "applications/main/ibutton/scenes/ibutton_scene_exit_confirm.c": {
+    "All unsaved data will be lost!": "Несохранённое пропадёт!",
+    "Exit": "Выйти",
+    "Exit to iButton Menu?": "В меню iButton?",
+    "Stay": "Остаться"
+  },
+  "applications/main/ibutton/scenes/ibutton_scene_info.c": {
+    "More": "Ещё",
+    "Name:%s\\n\\e#%s %s\\e#\\n": "Имя:%s\\n\\e#%s %s\\e#\\n"
+  },
+  "applications/main/ibutton/scenes/ibutton_scene_read.c": {
+    "Connect key\\nwith pogo pins": "Прижмите\\nключ к пинам",
+    "Reading": "Чтение"
+  },
+  "applications/main/ibutton/scenes/ibutton_scene_read_error.c": {
+    "More": "Ещё",
+    "Retry": "Повтор"
+  },
+  "applications/main/ibutton/scenes/ibutton_scene_read_key_menu.c": {
+    "Data Info": "Данные ключа",
+    "Emulate": "Эмулировать",
+    "Full Write on Same Type": "Весь ключ (тот же тип)",
+    "Save": "Сохранить",
+    "Write ID": "Записать ID"
+  },
+  "applications/main/ibutton/scenes/ibutton_scene_read_success.c": {
+    "More": "Ещё",
+    "Retry": "Повтор"
+  },
+  "applications/main/ibutton/scenes/ibutton_scene_retry_confirm.c": {
+    "All unsaved data will be lost!": "Несохранённое пропадёт!",
+    "Retry": "Повтор",
+    "Retry Reading?": "Считать ещё раз?",
+    "Stay": "Остаться"
+  },
+  "applications/main/ibutton/scenes/ibutton_scene_save_name.c": {
+    "Name the key": "Имя ключа"
+  },
+  "applications/main/ibutton/scenes/ibutton_scene_save_success.c": {
+    "Saved": "Сохранено"
+  },
+  "applications/main/ibutton/scenes/ibutton_scene_saved_key_menu.c": {
+    "Delete": "Удалить",
+    "Edit": "Изменить",
+    "Emulate": "Эмулировать",
+    "Full Write on Same Type": "Весь ключ (тот же тип)",
+    "Info": "Сведения",
+    "Rename": "Переименовать",
+    "Write ID": "Записать ID"
+  },
+  "applications/main/ibutton/scenes/ibutton_scene_start.c": {
+    "Add Manually": "Добавить вручную",
+    "Read": "Читать",
+    "Saved": "Сохранённые"
+  },
+  "applications/main/ibutton/scenes/ibutton_scene_write.c": {
+    "Full Writing": "Полная запись",
+    "Unsaved\\n%s": "Не сохранено\\n%s",
+    "Writing ID": "Запись ID"
+  },
+  "applications/main/ibutton/scenes/ibutton_scene_write_success.c": {
+    "Successfully written!": "Ключ записан!"
+  },
+  "applications/main/lfrfid/lfrfid.c": {
+    "Cannot create\\napp folder": "Сбой создания\\nпапки",
+    "Cannot load\\nkey file": "Ошибка чтения\\nфайла ключа",
+    "Cannot save\\nkey file": "Ошибка записи\\nфайла ключа"
+  },
+  "applications/main/lfrfid/scenes/lfrfid_scene_delete_confirm.c": {
+    "Cancel": "Отмена",
+    "Delete": "Удалить",
+    "\\e#Delete %s?\\e#\\n": "\\e#Удалить %s?\\e#\\n"
+  },
+  "applications/main/lfrfid/scenes/lfrfid_scene_delete_success.c": {
+    "Deleted": "Удалено"
+  },
+  "applications/main/lfrfid/scenes/lfrfid_scene_emulate.c": {
+    "Unsaved\\n": "Не сохранено\\n",
+    "\\e#Emulating\\e#\\n": "\\e#Эмуляция\\e#\\n"
+  },
+  "applications/main/lfrfid/scenes/lfrfid_scene_exit_confirm.c": {
+    "All unsaved data will be lost": "Несохранённое пропадёт",
+    "Exit": "Выйти",
+    "Exit to RFID Menu?": "В меню RFID?",
+    "Stay": "Остаться"
+  },
+  "applications/main/lfrfid/scenes/lfrfid_scene_extra_actions.c": {
+    "Read ASK (Animal, Ordinary Card)": "ASK (животные, карты)",
+    "Read PSK (Indala)": "Читать PSK (Indala)",
+    "Read RAW RFID data": "Читать RAW RFID"
+  },
+  "applications/main/lfrfid/scenes/lfrfid_scene_raw_info.c": {
+    "1. Hold card next to Flipper\\n": "1. Приложите карту\\n",
+    "2. Press OK\\n": "2. Нажмите OK\\n",
+    "3. Wait until data is read": "3. Дождитесь чтения",
+    "Insert an SD card\\n": "Для этой функции\\n",
+    "No SD Card!": "Нет карты SD",
+    "\\e#RAW RFID Data Reader\\e#\\n": "\\e#Чтение RAW RFID\\e#\\n",
+    "to use this function": "нужна карта SD"
+  },
+  "applications/main/lfrfid/scenes/lfrfid_scene_raw_name.c": {
+    "Name the raw file": "Имя файла RAW"
+  },
+  "applications/main/lfrfid/scenes/lfrfid_scene_raw_read.c": {
+    "Don't move\\nfor 5 sec.": "Не двигайте\\n5 секунд",
+    "RAW Reading error!": "Ошибка чтения RAW",
+    "Reading ASK": "Чтение ASK",
+    "Reading PSK": "Чтение PSK",
+    "This may be\\ncaused by SD\\ncard issues": "Проверьте\\nисправность\\nкарты SD"
+  },
+  "applications/main/lfrfid/scenes/lfrfid_scene_raw_success.c": {
+    "Now you can analyze files or\\n": "Изучите файлы или\\n",
+    "\\e#RAW RFID Read Success\\e#\\n": "\\e#RAW RFID прочитано\\e#\\n",
+    "send them to developers": "пришлите разработчикам"
+  },
+  "applications/main/lfrfid/scenes/lfrfid_scene_read_key_menu.c": {
+    "Emulate": "Эмулировать",
+    "Save": "Сохранить",
+    "Write": "Записать"
+  },
+  "applications/main/lfrfid/scenes/lfrfid_scene_read_success.c": {
+    "More": "Ещё",
+    "Retry": "Повтор"
+  },
+  "applications/main/lfrfid/scenes/lfrfid_scene_retry_confirm.c": {
+    "All unsaved data will be lost": "Несохранённое пропадёт",
+    "Retry": "Повтор",
+    "Retry Reading?": "Считать ещё раз?",
+    "Stay": "Остаться"
+  },
+  "applications/main/lfrfid/scenes/lfrfid_scene_rpc.c": {
+    "emulating\\n%s": "Эмуляция\\n%s"
+  },
+  "applications/main/lfrfid/scenes/lfrfid_scene_save_data.c": {
+    "Enter the data in hex": "Данные в HEX"
+  },
+  "applications/main/lfrfid/scenes/lfrfid_scene_save_name.c": {
+    "Name the card": "Имя карты"
+  },
+  "applications/main/lfrfid/scenes/lfrfid_scene_save_success.c": {
+    "Saved": "Сохранено"
+  },
+  "applications/main/lfrfid/scenes/lfrfid_scene_saved_info.c": {
+    "Name: %s\\n": "Имя: %s\\n"
+  },
+  "applications/main/lfrfid/scenes/lfrfid_scene_saved_key_menu.c": {
+    "Delete": "Удалить",
+    "Edit": "Изменить",
+    "Emulate": "Эмулировать",
+    "Info": "Сведения",
+    "Rename": "Переименовать",
+    "Write": "Записать"
+  },
+  "applications/main/lfrfid/scenes/lfrfid_scene_start.c": {
+    "Add Manually": "Добавить вручную",
+    "Extra Actions": "Другие действия",
+    "Read": "Читать",
+    "Saved": "Сохранённые"
+  },
+  "applications/main/lfrfid/scenes/lfrfid_scene_write.c": {
+    "Error": "Ошибка",
+    "Make sure this\\n": "Проверьте, что\\n",
+    "Still Trying to Write...": "Попытка записи...",
+    "This protocol\\ncannot be written": "Нет записи\\nдля протокола",
+    "Unsaved\\n%s": "Не сохранено\\n%s",
+    "Writing": "Запись",
+    "and not protected": "для записи",
+    "card is writable\\n": "карта доступна\\n"
+  },
+  "applications/main/lfrfid/scenes/lfrfid_scene_write_success.c": {
+    "Success!": "Готово!"
+  },
+  "applications/main/lfrfid/views/lfrfid_view_read.c": {
+    "Don't move card": "Не двигайте",
+    "Reading": "Чтение",
+    "Reading 1/2": "Чтение 1/2",
+    "Reading 2/2": "Чтение 2/2"
+  },
+  "applications/main/nfc/api/mosgortrans/mosgortrans_util.c": {
+    "90 minutes": "90 минут",
+    "Balance: %ld rub": "Баланс: %ld руб.",
+    "Balance: %ld rub\\n": "Баланс: %ld руб.\\n",
+    "Balance: %lu rub\\n": "Баланс: %lu руб.\\n",
+    "Fare: %s": "Тариф: %s",
+    "Ground": "Наземн.",
+    "Layout: %x\\n": "Формат: %x\\n",
+    "MCC": "МЦК",
+    "Metro": "Метро",
+    "Monorail": "Монорельс",
+    "Number: %010lu\\n": "Номер: %010lu\\n",
+    "Single": "Разовая",
+    "Transport department: %x\\n": "Код перевозчика: %x\\n",
+    "Transport: %s": "Транспорт: %s",
+    "Transport: %s\\n": "Транспорт: %s\\n",
+    "Trip from: %02d.%02d.%04d %02d:%02d": "Поездка: %02d.%02d.%04d %02d:%02d",
+    "Trip from: %02d.%02d.%04d %02d:%02d\\n": "Поездка: %02d.%02d.%04d %02d:%02d\\n",
+    "Trips left: %d": "Осталось поездок: %d",
+    "Trips left: %d\\n": "Осталось поездок: %d\\n",
+    "Trips: %d\\n": "Поездок: %d\\n",
+    "Unknown": "Неизвестно",
+    "Use before: %02d.%02d.%04d\\n": "Использовать до %02d.%02d.%04d\\n",
+    "Valid from: %02d.%02d.%04d": "Действует с %02d.%02d.%04d",
+    "Valid from: %02d.%02d.%04d\\n": "Действует с %02d.%02d.%04d\\n",
+    "Valid to: %02d.%02d.%04d": "Действует до %02d.%02d.%04d",
+    "Valid to: %02d.%02d.%04d\\n": "Действует до %02d.%02d.%04d\\n",
+    "Validator: %05d": "Валидатор: %05d",
+    "Validator: %05d\\n": "Валидатор: %05d\\n",
+    "\\e#No ticket": "\\e#Нет билета",
+    "\\n(M) from: %02d.%02d.%04d %02d:%02d": "\\nМетро: %02d.%02d.%04d %02d:%02d",
+    "\\nTransport: %s": "\\nТранспорт: %s",
+    "\\nTrip edit: %02d.%02d.%04d %02d:%02d": "\\nИзменение: %02d.%02d.%04d %02d:%02d",
+    "\\nTrip from: %02d.%02d.%04d %02d:%02d": "\\nПоездка: %02d.%02d.%04d %02d:%02d",
+    "\\nTrip switch: %02d.%02d.%04d %02d:%02d": "\\nПересадка: %02d.%02d.%04d %02d:%02d",
+    "\\nValid to: %02d.%02d.%04d": "\\nДействует до %02d.%02d.%04d",
+    "\\nValidator: %05d": "\\nВалидатор: %05d"
+  },
+  "applications/main/nfc/helpers/protocol_support/felica/felica.c": {
+    "All Blocks Are Unlocked": "Все блоки открыты",
+    "Key:": "Ключ:",
+    "Some Blocks Are Locked": "Часть блоков закрыта",
+    "Unlock": "Открыть"
+  },
+  "applications/main/nfc/helpers/protocol_support/felica/felica_render.c": {
+    "%zu areas found.\\n%zu services found.\\n\\n": "Областей: %zu\\nСервисов: %zu\\n\\n",
+    "-----Block 0x%02X-----\\n": "-----Блок 0x%02X-----\\n",
+    "::: ... are readable services\\n||| ... are locked services\\n": "::: ... доступные сервисы\\n||| ... закрытые сервисы\\n",
+    "Blocks: %u\\n": "Блоков: %u\\n",
+    "IC Type:\\n%s\\n": "Тип чипа:\\n%s\\n",
+    "No services or areas found.\\n": "Нет сервисов или областей.\\n",
+    "Systems found: %lu \\n": "Найдено систем: %lu \\n",
+    "Tech: JIS X 6319-4,\\nISO 18092 [NFC-F]\\n": "Тип: JIS X 6319-4,\\nISO 18092 [NFC-F]\\n",
+    "\\e#Blocks read:\\n": "\\e#Прочитанные блоки:\\n",
+    "\\e#Directory Tree:\\n": "\\e#Дерево каталогов:\\n",
+    "\\nAuth-protected blocks!": "\\nЕсть закрытые блоки!",
+    "\\nBlocks Read: %u/%u": "\\nПрочитано: %u/%u"
+  },
+  "applications/main/nfc/helpers/protocol_support/iso14443_3b/iso14443_3b_render.c": {
+    "  212 kBit/s supported\\n": "  212 кбит/с\\n",
+    "  424 kBit/s supported\\n": "  424 кбит/с\\n",
+    "  848 kBit/s supported\\n": "  848 кбит/с\\n",
+    "%u bytes\\n": "%u байт\\n",
+    "Bit rate PICC -> PCD:\\n": "Скорость PICC -> PCD:\\n",
+    "Bit rate PICC <- PCD:\\n": "Скорость PICC <- PCD:\\n",
+    "Bit rate PICC <-> PCD:\\n  106 kBit/s supported\\n": "Скорость PICC <-> PCD:\\n  106 кбит/с\\n",
+    "CID: %ssupported": "CID: %sподдерживается",
+    "Max frame size: ": "Макс. кадр: ",
+    "Max waiting time: %4.2g s\\n": "Ожидание до %4.2g с\\n",
+    "NAD: %ssupported\\n": "NAD: %sподдерживается\\n",
+    "Tech: ISO 14443-%c (NFC-B)\\n": "Тип: ISO 14443-%c (NFC-B)\\n",
+    "\\n::::::::::::::::[Protocol info]:::::::::::::::\\n": "\\n::::::::::[Протокол]::::::::::\\n",
+    "\\n::::::::::::[Application data]::::::::::::\\nRaw:": "\\n::::::[Данные приложения]::::::\\nДанные:",
+    "not ": "не "
+  },
+  "applications/main/nfc/helpers/protocol_support/iso14443_4a/iso14443_4a_render.c": {
+    "  212 kBit/s supported\\n": "  212 кбит/с\\n",
+    "  424 kBit/s supported\\n": "  424 кбит/с\\n",
+    "  848 kBit/s supported\\n": "  848 кбит/с\\n",
+    "%u bytes\\n": "%u байт\\n",
+    "Bit rate PICC -> PCD:\\n": "Скорость PICC -> PCD:\\n",
+    "Bit rate PICC <- PCD:\\n": "Скорость PICC <- PCD:\\n",
+    "Bit rate PICC <-> PCD:\\n  106 kBit/s supported\\n": "Скорость PICC <-> PCD:\\n  106 кбит/с\\n",
+    "CID: %ssupported": "CID: %sподдерживается",
+    "Max frame size: ": "Макс. кадр: ",
+    "Max waiting time: %4.2g s\\n": "Ожидание до %4.2g с\\n",
+    "NAD: %ssupported\\n": "NAD: %sподдерживается\\n",
+    "\\n::::::::::::::::[Protocol info]:::::::::::::::\\n": "\\n::::::::::[Протокол]::::::::::\\n",
+    "\\n:::::::::::::[Historical bytes]:::::::::::::\\nRaw:": "\\n::::::[Историч. байты]::::::\\nДанные:",
+    "\\n\\e#ISO14443-3A data": "\\n\\e#Данные ISO14443-3A",
+    "not ": "не "
+  },
+  "applications/main/nfc/helpers/protocol_support/iso15693_3/iso15693_3_render.c": {
+    "(%u blocks x %u bytes)": "(%u бл. x %u байт)",
+    "(Data is too big. Showing only the first %u bytes.)": "(Только первые %u байт.)",
+    ":::::::::::::::::::[Lock bits]::::::::::::::::::::\\n": "::::::::[Биты блокировки]::::::::\\n",
+    "AFI: %s locked\\n": "AFI: %s закрыт\\n",
+    "DSFID: %s locked\\n": "DSFID: %s закрыт\\n",
+    "IC Reference: %02X\\n": "Код чипа: %02X\\n",
+    "[LOCK]": "[ЗАКР]",
+    "\\e#Memory data\\n\\e*--------------------\\n": "\\e#Содержимое памяти\\n\\e*--------------------\\n",
+    "\\e#No available data\\n": "\\e#Нет данных\\n",
+    "\\n::::::::::::::::[General info]:::::::::::::::::\\n": "\\n::::::::::[Сведения]::::::::::\\n",
+    "\\nMemory: %u bytes\\n": "\\nПамять: %u байт\\n",
+    "not": "не"
+  },
+  "applications/main/nfc/helpers/protocol_support/mf_classic/mf_classic.c": {
+    "Update from Initial Card": "Обновить с исходной",
+    "Write to Initial Card": "Записать на исходную"
+  },
+  "applications/main/nfc/helpers/protocol_support/mf_classic/mf_classic_render.c": {
+    "\\nKeys Found: %u/%u": "\\nНайдено ключей: %u/%u",
+    "\\nSectors Read: %u/%u": "\\nСекторов: %u/%u"
+  },
+  "applications/main/nfc/helpers/protocol_support/mf_desfire/mf_desfire_render.c": {
+    " bytes, %lu bytes free": " Б, свободно %lu Б",
+    " maj %02x min %02x\\n": " Версия %02x.%02x\\n",
+    " size %02x proto %02x\\n": " Размер %02x протокол %02x\\n",
+    ", %lu File%s": ", файлов: %lu%s",
+    "Application %02x%02x%02x\\n": "Приложение %02x%02x%02x\\n",
+    "Auth required to read file data\\n": "Нужна авторизация\\n",
+    "File %d\\n": "Файл %d\\n",
+    "\\n%lu Application%s": "\\nПрил.: %lu%s",
+    "\\nAuth required to read apps!": "\\nНужна авторизация!",
+    "\\n\\e#ISO14443-4 data": "\\n\\e#Данные ISO14443-4",
+    "auth": "с проверкой",
+    "backup": "резервный",
+    "batch %02x:%02x:%02x:%02x:%02x\\n": "Партия %02x:%02x:%02x:%02x:%02x\\n",
+    "cnt limit %lu\\n": "Лимит счётчика %lu\\n",
+    "cyclic": "циклический",
+    "enciphered": "шифрованный",
+    "flags %d\\n": "Флаги %d\\n",
+    "freeMem %lu\\n": "Свободно: %lu\\n",
+    "hw %02x type %02x sub %02x\\n": "Чип %02x тип %02x подтип %02x\\n",
+    "key %lu version %u\\n": "Ключ %lu версия %u\\n",
+    "key opt %02X ver %02X\\n": "Ключ: опц. %02X вер. %02X\\n",
+    "limit %lu enabled %d\\n": "Лимит %lu вкл. %d\\n",
+    "linear": "линейный",
+    "lo %lu hi %lu\\n": "Мин. %lu макс. %lu\\n",
+    "num %lu max %lu\\n": "Кол-во %lu макс. %lu\\n",
+    "plain": "открытый",
+    "record %lu\\n": "Запись %lu\\n",
+    "s": "",
+    "size %lu\\n": "Размер %lu\\n",
+    "standard": "обычный",
+    "sw %02x type %02x sub %02x\\n": "ПО %02x тип %02x подтип %02x\\n",
+    "unknown": "неизвестно",
+    "value": "значение",
+    "week %02x year 20%02x\\n": "Неделя %02x год 20%02x\\n"
+  },
+  "applications/main/nfc/helpers/protocol_support/mf_plus/mf_plus_render.c": {
+    " maj %02x min %02x\\n": " Версия %02x.%02x\\n",
+    " size %02x proto %02x\\n": " Размер %02x протокол %02x\\n",
+    "\\n\\e#ISO14443-4 data": "\\n\\e#Данные ISO14443-4",
+    "batch %02x:%02x:%02x:%02x:%02x\\n": "Партия %02x:%02x:%02x:%02x:%02x\\n",
+    "hw %02x type %02x sub %02x\\n": "Чип %02x тип %02x подтип %02x\\n",
+    "sw %02x type %02x sub %02x\\n": "ПО %02x тип %02x подтип %02x\\n",
+    "week %d year %d\\n": "Неделя %d год %d\\n"
+  },
+  "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight.c": {
+    "Info": "Инфо",
+    "Raw Data": "Данные",
+    "Unlock": "Открыть",
+    "Write": "Записать"
+  },
+  "applications/main/nfc/helpers/protocol_support/mf_ultralight/mf_ultralight_render.c": {
+    "\\e#All Pages Are Unlocked!": "\\e#Все стр. открыты",
+    "\\e#Already Unlocked!": "\\e#Уже открыто!",
+    "\\e#Some Pages Are Locked!": "\\e#Есть закрытые стр.",
+    "\\nPassword: ": "\\nПароль: ",
+    "\\nThis card does not support\\npassword protection!": "\\nУ этой карты нет\\nзащиты паролем"
+  },
+  "applications/main/nfc/helpers/protocol_support/nfc_protocol_support.c": {
+    "Change UID": "Сменить UID",
+    "Delete": "Удалить",
+    "Don't move": "Не двигайте",
+    "Edit UID": "Изменить UID",
+    "Emulate": "Эмулировать",
+    "Emulate UID": "Эмулировать UID",
+    "Emulating": "Эмуляция",
+    "Emulating UID": "Эмуляция UID",
+    "Info": "Сведения",
+    "Log": "Журнал",
+    "More": "Ещё",
+    "Name the card": "Имя карты",
+    "Rename": "Переименовать",
+    "Restore to Original State": "Вернуть оригинал",
+    "Retry": "Повтор",
+    "Save": "Сохранить",
+    "Unsaved\\n%s": "Не сохранено\\n%s",
+    "emulating\\n%s": "Эмуляция\\n%s"
+  },
+  "applications/main/nfc/helpers/protocol_support/nfc_protocol_support_unlock_helper.c": {
+    "Don't move": "Не двигайте",
+    "Hold card next\\nto Flipper's back": "Приложите\\nкарту сзади",
+    "Unlocking": "Открытие"
+  },
+  "applications/main/nfc/helpers/protocol_support/slix/slix_render.c": {
+    "::::::::::::::::::::[Privacy]::::::::::::::::::::::\\n": ":::::::: [Приватность] ::::::::\\n",
+    ":::::::::::::::::::[Lock bits]::::::::::::::::::::\\n": "::::::::[Биты блокировки]::::::::\\n",
+    ":::::::::::::::::::[Signature]::::::::::::::::::\\n": "::::::::::[Подпись]::::::::::\\n",
+    "::::::::::::[Page protection]::::::::::::\\n": "::::::[Защита страниц]::::::\\n",
+    "Destroy": "Уничтожение",
+    "EAS: %s locked\\n": "EAS: %s закрыт\\n",
+    "PPL: %s locked\\n": "PPL: %s закрыт\\n",
+    "Pointer: H >= %02X\\n": "Указатель: H >= %02X\\n",
+    "Privacy": "Приватность",
+    "Privacy mode: %sabled\\n": "Приватность: %s\\n",
+    "R:  H %sprotec. L %sprotec.\\n": "Чт: H %sзащ. L %sзащ.\\n",
+    "Read": "Чтение",
+    "W: H %sprotec. L %sprotec.\\n": "Зп: H %sзащ. L %sзащ.\\n",
+    "Write": "Запись",
+    "\\n::::::::::::::::::[Passwords]:::::::::::::::::\\n": "\\n::::::::::[Пароли]::::::::::\\n",
+    "\\n\\e#ISO15693-3 data": "\\n\\e#Данные ISO15693-3",
+    "dis": "выкл.",
+    "en": "вкл.",
+    "not": "не",
+    "un": "не "
+  },
+  "applications/main/nfc/helpers/protocol_support/st25tb/st25tb_render.c": {
+    "\\n::::::::::::::::::::::[Blocks]::::::::::::::::::::::": "\\n::::::::::::[Блоки]::::::::::::",
+    "\\nSys. OTP: %08lX": "\\nСист. OTP: %08lX"
+  },
+  "applications/main/nfc/nfc_app.c": {
+    "Cannot create\\napp folder": "Сбой создания\\nпапки",
+    "Cannot load\\nkey file": "Ошибка чтения\\nфайла ключа",
+    "Cannot save\\nkey file": "Ошибка записи\\nфайла ключа",
+    "Error: NFC Chip Failed": "Сбой чипа NFC",
+    "Name: %s\\n": "Имя: %s\\n",
+    "Send error photo via\\nsupport.flipper.net": "Отправьте фото сбоя\\nsupport.flipper.net"
+  },
+  "applications/main/nfc/plugins/supported_cards/aic.c": {
+    "BCD valid: %s\\n": "Верный BCD: %s\\n",
+    "Bandai Namco Passport (Old)\\n": "Bandai Namco Passport (ст.)\\n",
+    "CRC check: %s\\n": "Проверка CRC: %s\\n",
+    "Decrypted serial number:\\n%02d%02d%02d%02d%02d%02d\\n": "Расшифр. серийный номер:\\n%02d%02d%02d%02d%02d%02d\\n",
+    "Invalid": "Ошибка",
+    "No": "Нет",
+    "Passed": "Пройдена",
+    "Yes": "Да",
+    "\\e#Amusement IC Card\\n": "\\e#Карта Amusement IC\\n",
+    "\\nAccess Code:\\n": "\\nКод доступа:\\n",
+    "\\nAccess code preamble wrong: expected 5, got %d\\n": "\\nНачало кода: вместо 5 получено %d\\n",
+    "\\nDecrypted S-PAD 0:\\n": "\\nРасшифр. S-PAD 0:\\n",
+    "\\nType:\\n": "\\nТип:\\n"
+  },
+  "applications/main/nfc/plugins/supported_cards/aime.c": {
+    "\\e#Aime Card\\nAccess Code: \\n%s\\nChecksum: %02X%02X%02X\\n": "\\e#Карта Aime\\nКод доступа: \\n%s\\nКонтр. сумма: %02X%02X%02X\\n"
+  },
+  "applications/main/nfc/plugins/supported_cards/all_in_one.c": {
+    "\\e#All-In-One\\nNumber: %lu\\nRides left: %u": "\\e#Единый\\nНомер: %lu\\nПоездок осталось: %u"
+  },
+  "applications/main/nfc/plugins/supported_cards/banapass.c": {
+    "No": "Нет",
+    "Potential clone:\\nAccess Code preamble\\nexpected 3, got %d\\n": "Возможна копия:\\nПервая цифра кода\\nдолжна быть 3, а тут %d\\n",
+    "Yes": "Да",
+    "\\nAccess Code:\\n": "\\nКод доступа:\\n",
+    "\\nBCD valid: %s\\n": "\\nВерный BCD: %s\\n",
+    "\\nChecksum:\\n": "\\nКонтрольная сумма:\\n",
+    "\\nMagic:\\n": "\\nСигнатура:\\n",
+    "\\nPlease check the back of\\nyour Bandai Namco Passport\\nfor the Access Code.\\n": "\\nКод доступа указан\\nна обороте карты\\nBandai Namco Passport.\\n",
+    "\\nPotential clone:\\nInvalid value block.": "\\nВозможна копия:\\nОшибка блока значения.",
+    "\\nValue: %08lX": "\\nЗначение: %08lX"
+  },
+  "applications/main/nfc/plugins/supported_cards/bip.c": {
+    "Balance: $%hu (flags %hu)\\n": "Баланс: $%hu (флаги %hu)\\n",
+    "Card Number: %lu\\n": "Номер карты: %lu\\n",
+    "Current Trip Window Ends:\\n  @": "Поездка действует до:\\n  @",
+    "\\e#Tarjeta Bip!\\n": "\\e#Карта Bip!\\n",
+    "\\n\\e#Last Charges (Trips)": "\\n\\e#Оплата поездок",
+    "\\n\\e#Last Top-ups": "\\n\\e#Пополнения"
+  },
+  "applications/main/nfc/plugins/supported_cards/clipper.c": {
+    "Agency: %s (%04x)\\n": "Перевозчик: %s (%04x)\\n",
+    "Balance: $%d.%02u\\n": "Баланс: $%d.%02u\\n",
+    "Card": "Карта",
+    "City Street": "Улица",
+    "Counter: %u\\n": "Счётчик: %u\\n",
+    "Date Off: ": "Дата выхода: ",
+    "Date: ": "Дата: ",
+    "Fare: $%d.%02u\\n": "Тариф: $%d.%02u\\n",
+    "Mobile Device": "Телефон",
+    "Never": "Никогда",
+    "Off: %s (%04x)\\n": "Выход: %s (%04x)\\n",
+    "On: %s (%04x)\\n": "Вход: %s (%04x)\\n",
+    "Serial: %": "Серийный номер: %",
+    "Transaction Id: %u\\n": "Номер операции: %u\\n",
+    "Type: %s\\n": "Тип: %s\\n",
+    "Unknown": "Неизвестно",
+    "Vehicle id: %d\\n": "Номер ТС: %d\\n",
+    "Zone 1": "Зона 1",
+    "Zone 2": "Зона 2",
+    "Zone 3": "Зона 3",
+    "Zone 4": "Зона 4",
+    "Zone 5": "Зона 5",
+    "Zone 6": "Зона 6",
+    "\\e#Last Update\\n": "\\e#Обновлено\\n",
+    "\\e#Ride Record\\n": "\\e#Поездка\\n",
+    "\\nTerminal: 0x%04x\\n": "\\nТерминал: 0x%04x\\n",
+    "\\nTime Off: ": "\\nВремя выхода: ",
+    "\\nTime: ": "\\nВремя: "
+  },
+  "applications/main/nfc/plugins/supported_cards/gallagher.c": {
+    "\\e#Gallagher NZ\\nFacility %c%u\\nCard %lu (IL %u)": "\\e#Gallagher NZ\\nОбъект %c%u\\nКарта %lu (IL %u)"
+  },
+  "applications/main/nfc/plugins/supported_cards/hi.c": {
+    "\\e#HI! Card\\n": "\\e#Карта HI!\\n"
+  },
+  "applications/main/nfc/plugins/supported_cards/hid.c": {
+    "\\e#HID Card\\n%dbit\\n%llx": "\\e#Карта HID\\n%d бит\\n%llx"
+  },
+  "applications/main/nfc/plugins/supported_cards/hotels.c": {
+    "Unknown": "Неизвестно",
+    "\\e#Hotel\\n%s": "\\e#Отель\\n%s"
+  },
+  "applications/main/nfc/plugins/supported_cards/hworld.c": {
+    "Check-in Date: \\n%04u-%02d-%02d\\n%02d:%02d:00\\n": "Заезд: \\n%04u-%02d-%02d\\n%02d:%02d:00\\n",
+    "Expiration Date: \\n%04u-%02d-%02d\\n%02d:%02d:00": "Действует до: \\n%04u-%02d-%02d\\n%02d:%02d:00",
+    "Room Num: %u%02u\\n": "Номер: %u%02u\\n",
+    "Standard room key": "Ключ от номера",
+    "VIP card": "Карта VIP",
+    "\\e#H World Card\\n": "\\e#Карта H World\\n"
+  },
+  "applications/main/nfc/plugins/supported_cards/itso.c": {
+    "\\e#ITSO Card\\n": "\\e#Карта ITSO\\n",
+    "\\nExpiry: ": "\\nДо: "
+  },
+  "applications/main/nfc/plugins/supported_cards/microel.c": {
+    "Previus Credit: %d.%02d E \\n": "Было: %d.%02d E \\n",
+    "\\e#Microel Card\\n": "\\e#Карта Microel\\n",
+    "\\nCurrent Credit: %d.%02d E \\n": "\\nБаланс: %d.%02d E \\n"
+  },
+  "applications/main/nfc/plugins/supported_cards/mizip.c": {
+    "Previus Credit: %d.%02d E \\n": "Было: %d.%02d E \\n",
+    "\\e#MiZIP Card\\n": "\\e#Карта MiZIP\\n",
+    "\\nCurrent Credit: %d.%02d E \\n": "\\nБаланс: %d.%02d E \\n"
+  },
+  "applications/main/nfc/plugins/supported_cards/mykey.c": {
+    "Blank: %s\\n": "Пустая: %s\\n",
+    "Current credit: %d.%02d euros\\n": "Баланс: %d.%02d евро\\n",
+    "No history available!": "Истории нет",
+    "Op. history (newest first):": "Операции (сначала новые):",
+    "Prod. date: %02X/%02X/%04X\\n": "Выпуск: %02X/%02X/%04X\\n",
+    "Serial#: %08lX\\n": "Серийный номер: %08lX\\n",
+    "\\e#Bricked!\\nBlock 6 is 0!": "\\e#Не работает!\\nВ блоке 6 ноль!",
+    "\\nOp. count: %zu\\n": "\\nОпераций: %zu\\n",
+    "maybe": "возможно",
+    "no": "нет",
+    "yes": "да"
+  },
+  "applications/main/nfc/plugins/supported_cards/myki.c": {
+    "\\e#myki\\nNo.: ": "\\e#myki\\nНомер: "
+  },
+  "applications/main/nfc/plugins/supported_cards/ndef.c": {
+    "AUTH": "Защита",
+    "Contact\\n": "Контакт\\n",
+    "Empty\\n": "Пусто\\n",
+    "Mail": "Почта",
+    "Media Type": "Медиатип",
+    "No data parsed\\n": "Нет данных\\n",
+    "PWD": "Пароль",
+    "Payload": "Данные",
+    "Phone": "Телефон",
+    "SmartPoster\\nContained records below\\n\\n": "SmartPoster\\nВложенные записи:\\n\\n",
+    "SmartPoster\\nNesting too deep\\n\\n": "SmartPoster\\nСлишком много уровней\\n\\n",
+    "Text\\n": "Текст\\n",
+    "Type": "Тип",
+    "Type name format": "Формат имени типа",
+    "Unknown\\n": "Неизвестно\\n",
+    "Unsupported\\n": "Не поддерживается\\n",
+    "Well-known Type": "Стандартный тип",
+    "\\e#NDEF Format Data\\nCard type: %s\\n": "\\e#Данные NDEF\\nТип карты: %s\\n",
+    "\\e*> M%zu: Empty\\n\\n": "\\e*> M%zu: Пусто\\n\\n",
+    "\\e*> SP: Empty\\n\\n": "\\e*> SP: Пусто\\n\\n"
+  },
+  "applications/main/nfc/plugins/supported_cards/opal.c": {
+    " at ": " в ",
+    "Auto-topup enabled\\n": "Автоплатёж включён\\n",
+    "Automated tap off: failed to tap off": "Автовыход: нет отметки",
+    "Bus": "Автобус",
+    "Card blocked\\n": "Карта заблокирована\\n",
+    "Ferry / Light Rail": "Паром / трамвай",
+    "Manly Ferry": "Паром Manly",
+    "New / Unused": "Новая карта",
+    "Rail / Metro": "Поезд / метро",
+    "Tap off: distance fare": "Выход: по расстоянию",
+    "Tap off: end of trip without start": "Выход без входа",
+    "Tap off: flat fare": "Выход: фикс. тариф",
+    "Tap off: reversal": "Выход: отмена",
+    "Tap on: new journey": "Вход: начало поездки",
+    "Tap on: rejected": "Вход отклонён",
+    "Tap on: transfer from other mode": "Пересадка на другой вид",
+    "Tap on: transfer from same mode": "Пересадка на тот же вид",
+    "Unknown mode": "Вид неизвестен",
+    "Unknown usage": "Событие неизвестно",
+    "\\e#Opal: $%s%ld.%02hu\\nNo.: 3085 22%02hhu %04hu %03hu%01hhu\\n%s, %s\\n": "\\e#Opal: $%s%ld.%02hu\\nКарта: 3085 22%02hhu %04hu %03hu%01hhu\\n%s, %s\\n",
+    "\\nWeekly journeys: %hhu, Txn #%hu\\n": "\\nЗа неделю: %hhu, оп. #%hu\\n"
+  },
+  "applications/main/nfc/plugins/supported_cards/plantain.c": {
+    "Amount: %d rub": "Сумма: %d руб.",
+    "Balance: %ld rub\\n": "Баланс: %ld руб.\\n",
+    "Last pay: %02d.%02d.%04d %02d:%02d\\n": "Оплата: %02d.%02d.%04d %02d:%02d\\n",
+    "Number: ": "Номер: ",
+    "Tariff: %d rub\\n": "Тариф: %d руб.\\n",
+    "Trip start: %02d.%02d.%04d %02d:%02d\\n": "Начало: %02d.%02d.%04d %02d:%02d\\n",
+    "Trips (Ground): %d\\n": "Наземных поездок: %d\\n",
+    "Trips (Metro): %d\\n": "Поездок в метро: %d\\n",
+    "Trips: %d\\n": "Поездок: %d\\n",
+    "Validator: %d\\n": "Валидатор: %d\\n",
+    "\\e#Plantain card\\n": "\\e#Подорожник\\n"
+  },
+  "applications/main/nfc/plugins/supported_cards/social_moscow.c": {
+    "Ground": "Наземн.",
+    "Metro": "Метро",
+    "\\e#Social \\ecard\\nNumber: %lx %x %llx %x\\nOMC: %llx\\nValid for: %02x/%02x %02x%02x\\n": "\\e#\\ecСоциальная карта\\nНомер: %lx %x %llx %x\\nОМС: %llx\\nСрок: %02x/%02x %02x%02x\\n"
+  },
+  "applications/main/nfc/plugins/supported_cards/troika.c": {
+    "Ediny": "Единый",
+    "Metro": "Метро",
+    "TAT": "ТАТ",
+    "\\e#Troyka card\\n": "\\e#Тройка\\n"
+  },
+  "applications/main/nfc/plugins/supported_cards/trt.c": {
+    "Balance: %u.%02u RMB\\n": "Баланс: %u.%02u RMB\\n",
+    "Sale Date: \\n%04u-%02d-%02d %02d:%02d": "Дата продажи: \\n%04u-%02d-%02d %02d:%02d",
+    "Single-Use Ticket\\n": "Разовый билет\\n",
+    "\\e#TRT Tianjin Metro\\n": "\\e#Метро Тяньцзиня TRT\\n"
+  },
+  "applications/main/nfc/plugins/supported_cards/two_cities.c": {
+    "\\e#Troika+Plantain\\nPN: %lluX\\nPB: %lu rur.\\nTN: %lu\\nTB: %u rur.\\n": "\\e#Тройка+Подорожник\\nПодор.: %lluX\\nБаланс: %lu руб.\\nТройка: %lu\\nБаланс: %u руб.\\n"
+  },
+  "applications/main/nfc/plugins/supported_cards/umarsh.c": {
+    "\\e#Umarsh\\nCard number: %lu\\nRegion: %02u\\nTerminal number: %lu\\nRefill counter: %u\\nBalance: %u.%02u RUR": "\\e#Умарш\\nНомер карты: %lu\\nРегион: %02u\\nТерминал: %lu\\nПополнений: %u\\nБаланс: %u.%02u руб.",
+    "\\nExpires: %02u.%02u.%u": "\\nИстекает: %02u.%02u.%u",
+    "\\nLast refill: %02u.%02u.%u": "\\nПополнение: %02u.%02u.%u",
+    "\\nValid to: %02u.%02u.%u": "\\nДействует до: %02u.%02u.%u"
+  },
+  "applications/main/nfc/plugins/supported_cards/washcity.c": {
+    "\\e#WashCity\\nCard number: %0*llX\\nBalance: %lu.%02u EUR": "\\e#WashCity\\nНомер карты: %0*llX\\nБаланс: %lu.%02u EUR"
+  },
+  "applications/main/nfc/scenes/nfc_scene_debug.c": {
+    "Field": "Поле"
+  },
+  "applications/main/nfc/scenes/nfc_scene_delete.c": {
+    "Cancel": "Отмена",
+    "Delete": "Удалить",
+    "\\e#Delete %s?\\e#": "\\e#Удалить %s?\\e#"
+  },
+  "applications/main/nfc/scenes/nfc_scene_delete_success.c": {
+    "Deleted": "Удалено"
+  },
+  "applications/main/nfc/scenes/nfc_scene_des_auth_key_input.c": {
+    "Enter key in hex": "Введите ключ (HEX)"
+  },
+  "applications/main/nfc/scenes/nfc_scene_des_auth_unlock_warn.c": {
+    "Cancel": "Отмена",
+    "Risky Action!": "Есть риск!",
+    "Unlock": "Открыть",
+    "Unlock with key: ": "Открыть ключом: "
+  },
+  "applications/main/nfc/scenes/nfc_scene_detect.c": {
+    "Hold card next\\nto Flipper's back": "Приложите\\nкарту сзади",
+    "Reading": "Чтение"
+  },
+  "applications/main/nfc/scenes/nfc_scene_exit_confirm.c": {
+    "All unsaved data will be lost": "Несохранённое пропадёт",
+    "Exit": "Выйти",
+    "Exit to NFC Menu?": "В меню NFC?",
+    "Stay": "Остаться"
+  },
+  "applications/main/nfc/scenes/nfc_scene_extra_actions.c": {
+    "MIFARE Classic Keys": "Ключи MIFARE Classic",
+    "MIFARE Ultralight C Keys": "Ключи MF Ultralight C",
+    "Read Specific Card Type": "Выбрать тип карты",
+    "Unlock NTAG/Ultralight": "Доступ NTAG/Ultralight",
+    "Unlock SLIX-L": "Открыть SLIX-L"
+  },
+  "applications/main/nfc/scenes/nfc_scene_felica_more_info.c": {
+    "System %04X": "Система %04X"
+  },
+  "applications/main/nfc/scenes/nfc_scene_felica_system.c": {
+    "Directory": "Каталог",
+    "Readable serv %04X": "Чтение сервиса %04X",
+    "Service 0x%04X\\n": "Сервис 0x%04X\\n"
+  },
+  "applications/main/nfc/scenes/nfc_scene_field.c": {
+    "Field is on\\nDon't leave device\\nin this mode for too long.": "Поле включено\\nНе оставляйте этот\\nрежим надолго"
+  },
+  "applications/main/nfc/scenes/nfc_scene_generate_info.c": {
+    "More": "Ещё"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_classic_keys.c": {
+    "Add": "Добавить",
+    "List": "Все",
+    "MIFARE Classic Keys": "Ключи MF Classic",
+    "System dict: %lu": "Системный: %lu",
+    "User dict: %lu": "Свои: %lu"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_classic_keys_add.c": {
+    "Enter the key in hex": "Введите ключ (HEX)"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_classic_keys_delete.c": {
+    "Cancel": "Отмена",
+    "Delete": "Удалить",
+    "Delete this key?": "Удалить ключ?"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_classic_keys_list.c": {
+    "Select key to delete:": "Ключ для удаления"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_classic_keys_warn_duplicate.c": {
+    "Key Already Exists!": "Ключ уже есть!",
+    "Please enter a\\n": "Введите\\n",
+    "different key.": "другой ключ"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_classic_update_initial.c": {
+    "Updating\\nDon't move...": "Обновление\\nНе двигайте",
+    "Use the source\\ncard only": "Нужна только\\nисх. карта"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_classic_update_initial_success.c": {
+    "Updated": "Обновлено"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_classic_update_initial_wrong_card.c": {
+    "Data management\\nis only possible\\nwith source card": "Для работы\\nнужна только\\nисходная карта",
+    "Retry": "Повтор",
+    "Wrong Card!": "Другая карта!"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_classic_write_initial.c": {
+    "Use the source\\ncard only": "Нужна только\\nисх. карта",
+    "Writing": "Запись",
+    "Writing\\nDon't move...": "Запись\\nНе двигайте"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_classic_write_initial_fail.c": {
+    "Finish": "Готово",
+    "Not all sectors\\nwere written\\ncorrectly.": "Часть секторов\\nзаписана\\nс ошибками",
+    "Writing gone wrong!": "Ошибка записи!"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_classic_write_initial_success.c": {
+    "Success!": "Готово!"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_classic_write_initial_wrong_card.c": {
+    "Go to NFC Magic\\napp if you want to\\nwrite blanks": "Для заготовок\\nиспользуйте\\nNFC Magic",
+    "Retry": "Повтор",
+    "Use The Source Card!": "Нужна исходная карта"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_desfire_app.c": {
+    "App info": "О приложении",
+    "File %d": "Файл %d"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_desfire_more_info.c": {
+    "App %02x%02x%02x": "Прил. %02x%02x%02x",
+    "Card info": "О карте"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_ultralight_c_keys.c": {
+    "Add": "Добавить",
+    "List": "Все",
+    "MIFARE Ultralight C Keys": "Ключи MF Ultralight C",
+    "System dict: %lu": "Системный: %lu",
+    "User dict: %lu": "Свои: %lu"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_ultralight_c_keys_add.c": {
+    "Enter the key in hex": "Введите ключ (HEX)"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_ultralight_c_keys_delete.c": {
+    "Cancel": "Отмена",
+    "Delete": "Удалить",
+    "Delete this key?": "Удалить ключ?"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_ultralight_c_keys_list.c": {
+    "Select key to delete:": "Ключ для удаления"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_ultralight_c_keys_warn_duplicate.c": {
+    "Key Already Exists!": "Ключ уже есть!",
+    "Please enter a\\n": "Введите\\n",
+    "different key.": "другой ключ"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_ultralight_key_input.c": {
+    "Enter the password in hex": "Введите пароль (HEX)"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_ultralight_unlock_menu.c": {
+    "Enter Password Manually": "Ввести пароль вручную"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_ultralight_unlock_warn.c": {
+    "Cancel": "Отмена",
+    "Continue": "Дальше",
+    "Risky Action!": "Есть риск!",
+    "Risky action!": "Есть риск!",
+    "Try to unlock the card with\\npassword: ": "Открыть карту?\\nПароль: ",
+    "Wrong password\\ncan block your\\ncard.": "Ошибка пароля\\nможет закрыть\\nдоступ к карте",
+    "\\nWarning: incorrect password\\nwill block the card!": "\\nОшибка пароля\\nзаблокирует карту!"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_ultralight_write.c": {
+    "Apply the initial\\ncard only": "Нужна только\\nисх. карта",
+    "Writing": "Запись",
+    "Writing\\nDon't move...": "Запись\\nНе двигайте"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_ultralight_write_fail.c": {
+    "Card protected by\\npassword, AUTH0\\nor lock bits": "Есть защита:\\nпароль, AUTH0\\nили биты блок.",
+    "Finish": "Готово",
+    "Writing gone wrong!": "Ошибка записи!"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_ultralight_write_success.c": {
+    "Successfully\\nwritten": "Запись\\nзавершена"
+  },
+  "applications/main/nfc/scenes/nfc_scene_mf_ultralight_wrong_card.c": {
+    "Card of the same\\ntype should be\\n presented": "Приложите\\nкарту того же\\nтипа",
+    "Retry": "Повтор",
+    "This is wrong card": "Другая карта"
+  },
+  "applications/main/nfc/scenes/nfc_scene_restore_original.c": {
+    "Original file\\nrestored": "Оригинал\\nвозвращён"
+  },
+  "applications/main/nfc/scenes/nfc_scene_restore_original_confirm.c": {
+    "Cancel": "Отмена",
+    "It will be returned\\nto its original state.": "Данные станут\\nкак раньше",
+    "Restore": "Вернуть",
+    "Restore Card Data?": "Вернуть данные?"
+  },
+  "applications/main/nfc/scenes/nfc_scene_retry_confirm.c": {
+    "All unsaved data will be lost": "Несохранённое пропадёт",
+    "Retry": "Повтор",
+    "Retry Reading?": "Считать ещё раз?",
+    "Stay": "Остаться"
+  },
+  "applications/main/nfc/scenes/nfc_scene_save_confirm.c": {
+    "All unsaved data will be lost": "Несохранённое пропадёт",
+    "Save": "Сохр.",
+    "Save the Key?": "Сохранить ключ?",
+    "Skip": "Пропуск"
+  },
+  "applications/main/nfc/scenes/nfc_scene_save_success.c": {
+    "Saved": "Сохранено"
+  },
+  "applications/main/nfc/scenes/nfc_scene_select_protocol.c": {
+    "Multi-protocol card": "Несколько протоколов",
+    "Read": "Читать",
+    "Read as": "Читать как"
+  },
+  "applications/main/nfc/scenes/nfc_scene_set_atqa.c": {
+    "Enter ATQA in hex": "Введите ATQA (HEX)"
+  },
+  "applications/main/nfc/scenes/nfc_scene_set_sak.c": {
+    "Enter SAK in hex": "Введите SAK (HEX)"
+  },
+  "applications/main/nfc/scenes/nfc_scene_set_type.c": {
+    "NFC-A 4-bytes UID": "NFC-A UID 4 байта",
+    "NFC-A 7-bytes UID": "NFC-A UID 7 байт"
+  },
+  "applications/main/nfc/scenes/nfc_scene_set_uid.c": {
+    "Enter UID in hex": "Введите UID (HEX)"
+  },
+  "applications/main/nfc/scenes/nfc_scene_slix_key_input.c": {
+    "Enter the password in hex": "Введите пароль (HEX)"
+  },
+  "applications/main/nfc/scenes/nfc_scene_slix_unlock.c": {
+    "Hold card next\\nto Flipper's back": "Приложите\\nкарту сзади",
+    "Unlocking": "Открытие"
+  },
+  "applications/main/nfc/scenes/nfc_scene_slix_unlock_menu.c": {
+    "Enter Password Manually": "Ввести пароль вручную"
+  },
+  "applications/main/nfc/scenes/nfc_scene_slix_unlock_success.c": {
+    "More": "Ещё",
+    "Retry": "Повтор",
+    "SLIX Unlocked!": "SLIX открыта!",
+    "\\nPrivacy Mode: Disabled": "\\nПриватность отключена"
+  },
+  "applications/main/nfc/scenes/nfc_scene_start.c": {
+    "Add Manually": "Добавить вручную",
+    "Debug": "Отладка",
+    "Extra Actions": "Другие действия",
+    "Read": "Читать",
+    "Saved": "Сохранённые"
+  },
+  "applications/main/nfc/scenes/nfc_scene_supported_card.c": {
+    "More": "Ещё"
+  },
+  "applications/main/subghz/helpers/subghz_frequency_analyzer_log_item_array.c": {
+    "Count A": "Число +",
+    "Count D": "Число -",
+    "Freq. A": "Част. +",
+    "Freq. D": "Част. -",
+    "RSSI A": "RSSI +",
+    "RSSI D": "RSSI -",
+    "Seq. A": "Ном. +",
+    "Seq. D": "Ном. -"
+  },
+  "applications/main/subghz/scenes/subghz_scene_delete.c": {
+    "Cancel": "Отмена",
+    "Delete": "Удалить",
+    "\\e#Delete %s?\\e#\\n": "\\e#Удалить %s?\\e#\\n"
+  },
+  "applications/main/subghz/scenes/subghz_scene_delete_raw.c": {
+    "Cancel": "Отмена",
+    "Delete": "Удалить",
+    "\\e#Delete %s?\\e#\\nRAW signal\\n": "\\e#Удалить %s?\\e#\\nСигнал RAW\\n"
+  },
+  "applications/main/subghz/scenes/subghz_scene_delete_success.c": {
+    "Deleted": "Удалено"
+  },
+  "applications/main/subghz/scenes/subghz_scene_more_raw.c": {
+    "Delete": "Удалить",
+    "Rename": "Переименовать"
+  },
+  "applications/main/subghz/scenes/subghz_scene_need_saving.c": {
+    "Exit": "Выйти",
+    "Stay": "Остаться",
+    "\\e#Exit to Sub-GHz Menu?\\e#\\nAll unsaved data will be lost": "\\e#В меню Sub-GHz?\\e#\\nНесохранённое пропадёт"
+  },
+  "applications/main/subghz/scenes/subghz_scene_radio_setting.c": {
+    "External": "Внешний",
+    "Internal": "Встроен.",
+    "Module": "Модуль"
+  },
+  "applications/main/subghz/scenes/subghz_scene_read_raw.c": {
+    "Function requires\\nan SD card.": "Для этой функции\\nнужна карта SD"
+  },
+  "applications/main/subghz/scenes/subghz_scene_receiver_config.c": {
+    "Bin_Raw:": "Бин. RAW:",
+    "Frequency:": "Частота:",
+    "Hopping:": "Перебор:",
+    "Lock Keyboard": "Блокировка кнопок",
+    "Modulation:": "Модуляция:",
+    "OFF": "Выкл",
+    "ON": "Вкл",
+    "RSSI Threshold:": "Порог RSSI:",
+    "Sound:": "Звук:"
+  },
+  "applications/main/subghz/scenes/subghz_scene_receiver_info.c": {
+    "Error history parse.": "Сбой журнала"
+  },
+  "applications/main/subghz/scenes/subghz_scene_region_info.c": {
+    "%lu-%lu kHz\\n": "%lu-%lu кГц\\n",
+    "Region Information": "Данные региона",
+    "Region: %s\\nBands:\\n": "Регион: %s\\nДиапазоны:\\n",
+    "Region: N/A\\n": "Регион: неизвестен\\n"
+  },
+  "applications/main/subghz/scenes/subghz_scene_rpc.c": {
+    "loaded\\n%s": "Открыт\\n%s"
+  },
+  "applications/main/subghz/scenes/subghz_scene_save_name.c": {
+    "Name signal": "Имя сигнала",
+    "No name file": "Нет имени"
+  },
+  "applications/main/subghz/scenes/subghz_scene_save_success.c": {
+    "Saved": "Сохранено"
+  },
+  "applications/main/subghz/scenes/subghz_scene_saved_menu.c": {
+    "Delete": "Удалить",
+    "Emulate": "Эмулировать",
+    "Rename": "Переименовать"
+  },
+  "applications/main/subghz/scenes/subghz_scene_set_type.c": {
+    "Function requires\\nan SD card with\\nfresh databases.": "Нужна карта SD\\nс актуальными\\nбазами данных"
+  },
+  "applications/main/subghz/scenes/subghz_scene_show_error.c": {
+    "Back": "Назад"
+  },
+  "applications/main/subghz/scenes/subghz_scene_start.c": {
+    "Add Manually": "Добавить вручную",
+    "Frequency Analyzer": "Анализатор частот",
+    "Radio Settings": "Настройки радио",
+    "Read": "Читать",
+    "Read RAW": "Читать RAW",
+    "Region Information": "Данные региона",
+    "Saved": "Сохранённые"
+  },
+  "applications/main/subghz/scenes/subghz_scene_transmitter.c": {
+    "Protocol not\\nfound!": "Протокол\\nне найден!"
+  },
+  "applications/main/subghz/subghz.c": {
+    "No SD card or\\ndatabase found.\\nSome app function\\nmay be reduced.": "Нет карты SD или\\nбазы данных.\\nЧасть функций\\nнедоступна."
+  },
+  "applications/main/subghz/subghz_history.c": {
+    "    Free heap LOW": "  Мало памяти",
+    "   Memory is FULL": "  Память полна"
+  },
+  "applications/main/subghz/subghz_i.c": {
+    "Cannot create\\nfolder": "Сбой создания\\nпапки",
+    "Cannot parse\\nfile": "Ошибка чтения\\nфайла",
+    "Cannot rename\\n file/directory": "Сбой смены\\nимени",
+    "Error in protocol\\nparameters\\ndescription": "Ошибка в\\nпараметрах\\nпротокола",
+    "File not available\\n file/directory": "Файл или папка\\nнедоступны",
+    "Firmware update needed": "Нужна новая прошивка",
+    "Please update\\nfirmware before\\nusing this feature\\nflipp.dev/upd": "Сначала\\nобновите\\nпрошивку\\nflipp.dev/upd",
+    "Transmission is Blocked!": "Передача запрещена",
+    "Transmission on\\nthis frequency is\\nrestricted in your\\nregion": "В вашем регионе\\nнельзя вести\\nпередачу на этой\\nчастоте"
+  },
+  "applications/main/subghz/views/receiver.c": {
+    "Config": "Настр.",
+    "Locked": "Блокировка",
+    "Scanning...": "Поиск...",
+    "To unlock\\npress:": "Снять блок.\\nНажмите:",
+    "Unlocked": "Блок. снята"
+  },
+  "applications/main/subghz/views/subghz_frequency_analyzer.c": {
+    "Frequency Analyzer": "Анализатор частот",
+    "Frequency Analyzer [%s]": "Анализ частот [%s]",
+    "MHz": "МГц",
+    "No records": "Нет записей",
+    "The log is full! [%s]": "Журнал полон [%s]"
+  },
+  "applications/main/subghz/views/subghz_read_raw.c": {
+    "%zu spl.": "%zu отсч.",
+    "0 spl.": "0 отсч.",
+    "Config": "Настр.",
+    "Erase": "Стер.",
+    "Hold to repeat": "Удержите для повтора",
+    "More": "Ещё",
+    "New": "Нов.",
+    "REC": "Зап.",
+    "Save": "Сохр.",
+    "Send": "Пуск",
+    "Stop": "Стоп"
+  },
+  "applications/main/subghz/views/transmitter.c": {
+    "Save": "Сохр.",
+    "Send": "Пуск"
+  }
+}

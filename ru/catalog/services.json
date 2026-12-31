@@ -1,0 +1,116 @@
+{
+  "applications/services/bt/bt_service/bt.c": {
+    "Pairing code\\n%06lu": "Код BT\\n%06lu",
+    "Quit": "Выход",
+    "Verify code\\n%06lu": "Сверьте код\\n%06lu",
+    "Cancel": "Отмена",
+    "Radio stack doesn't support this app": "Радиостек несовместим",
+    "Unsupported radio stack": "Неверный радиостек"
+  },
+  "applications/services/desktop/scenes/desktop_scene_fault.c": {
+    "Flipper crashed\\n and was rebooted": "После сбоя Flipper\\nперезапущен"
+  },
+  "applications/services/desktop/scenes/desktop_scene_hw_mismatch.c": {
+    "HW target: %d\\nFW target: %d": "Плата: %d\\nПрошивка: %d",
+    "!!!! HW Mismatch !!!!": "Плата несовместима!"
+  },
+  "applications/services/desktop/scenes/desktop_scene_pin_input.c": {
+    "Wrong Attempts: %lu": "Ошибок: %lu",
+    "Enter PIN:": "Ваш PIN:",
+    "Wrong PIN try again:": "Ошибка! Ещё раз:"
+  },
+  "applications/services/desktop/scenes/desktop_scene_secure_enclave.c": {
+    "No Factory Keys Found": "Нет заводских ключей",
+    "Secure Enclave is damaged.\\n": "Сбой защищённой памяти.\\n",
+    "Some apps will not work.": "Часть ПО не работает."
+  },
+  "applications/services/desktop/views/desktop_view_debug.c": {
+    "Uptime: %luh%lum%lus": "Работа: %luч %luм %luс",
+    "Unknown": "Неизвестно",
+    "No info": "Нет данных",
+    "<none>": "<нет>"
+  },
+  "applications/services/desktop/views/desktop_view_lock_menu.c": {
+    "Lock": "Заблокировать",
+    "Unmute": "Включить звук",
+    "Mute": "Без звука",
+    "Default Mode": "Обычный режим",
+    "Dummy Mode": "Режим игрушки"
+  },
+  "applications/services/desktop/views/desktop_view_locked.c": {
+    "Locked": "Закрыто",
+    "To unlock\\npress:": "Открыть:\\nнажмите",
+    "Unlocked": "Открыто"
+  },
+  "applications/services/desktop/views/desktop_view_pin_input.c": {
+    "= clear": "= сброс"
+  },
+  "applications/services/desktop/views/desktop_view_pin_timeout.c": {
+    "Wrong PIN!": "Неверный PIN!",
+    "Timeout: %lus": "Пауза: %lu с"
+  },
+  "applications/services/dialogs/dialogs_api.c": {
+    "Back": "Назад"
+  },
+  "applications/services/gui/modules/byte_input.c": {
+    "Selected index": "Индекс",
+    "back to keyboard": "к клавиатуре",
+    "Save": "Сохранить",
+    "Move up for alternate input": "Вверх для смены ввода"
+  },
+  "applications/services/gui/modules/date_time_input.c": {
+    "                 H    H       M   M      S    S": "                 Ч    Ч       М    М       С    С",
+    "       H   H                  M   M      S    S": "       Ч   Ч                  М    М       С    С",
+    "     Y   Y   Y   Y        M   M      D    D": "     Г   Г   Г   Г        М    М       Д   Д"
+  },
+  "applications/services/gui/modules/file_browser.c": {
+    "<Empty>": "<Пусто>"
+  },
+  "applications/services/gui/modules/menu.c": {
+    "Empty": "Пусто"
+  },
+  "applications/services/gui/modules/validators.c": {
+    "This name\\nexists!\\nChoose\\nanother one.": "Имя уже\\nзанято!\\nВыберите\\nдругое."
+  },
+  "applications/services/loader/loader.c": {
+    "App Not Found": "нет приложения",
+    "Update firmware or app": "Обновите ПО или программу",
+    "Invalid File": "неверный файл",
+    "Update the app": "Обновите приложение",
+    "Invalid Manifest": "манифест",
+    "Missing Imports": "нет функций",
+    "Update firmware": "Обновите прошивку",
+    "HW Target\\nMismatch": "другая\\nмодель платы",
+    "App not supported": "Нет поддержки",
+    "Outdated App": "старая версия",
+    "Outdated\\nFirmware": "устарела\\nпрошивка",
+    "Error: %s": "Сбой: %s",
+    "%s\\nLearn more:\\nr.flipper.net/%s": "%s\\nПодробнее:\\nr.flipper.net/%s",
+    "Update needed": "Нужно обновление",
+    "Update firmware\\nto run this app": "Для запуска\\nобновите ПО",
+    "SD card needed": "Нужна SD-карта",
+    "Install SD card\\nto run this app": "Для запуска\\nвставьте SD",
+    "Error: Out of Memory": "Мало памяти",
+    "Not enough RAM to run the\\napp. Please reboot the device": "Мало ОЗУ для запуска.\\nПерезапустите Flipper",
+    "Reboot": "Перезапуск",
+    "Error": "Ошибка"
+  },
+  "applications/services/loader/loader_menu.c": {
+    "Settings": "Настройки"
+  },
+  "applications/services/power/power_service/views/power_off.c": {
+    "Battery low!": "Нужна зарядка!",
+    "Charge me!\\nOff in %lus!": "До выкл.\\n%lu с!",
+    "Cancel": "Назад",
+    "Hide": "Скрыть",
+    "Charge me!\\nDon't forget!": "Не\\nзабудь!",
+    "Hold a second...": "Секунду..."
+  },
+  "applications/services/power/power_service/views/power_unplug_usb.c": {
+    "It's now safe to unplug\\nthe USB cable": "Можно отключить\\nкабель USB"
+  },
+  "applications/services/rpc/rpc_gui.c": {
+    "Virtual Display": "Виртуальный экран",
+    "Waiting for frames...": "Ожидание кадров..."
+  }
+}

@@ -1,0 +1,411 @@
+{
+  "applications/main/archive/helpers/archive_favorites.c": {
+    "Go back": "Назад",
+    "It will be accessible from the\\nFavorites menu": "Настройка появится\\nв избранном",
+    "It will no longer be\\naccessible from the\\nFavorites menu": "Настройка исчезнет\\nиз избранного",
+    "Keep pinned": "Оставить",
+    "Pin": "Закрепить",
+    "Pin This Setting?": "Закрепить настройку?",
+    "Unpin": "Открепить",
+    "Unpin This Setting?": "Открепить настройку?"
+  },
+  "applications/main/archive/scenes/archive_scene_delete.c": {
+    "Cancel": "Отмена",
+    "Delete": "Удалить",
+    "\\e#Delete %s?\\e#": "\\e#Удалить %s?\\e#"
+  },
+  "applications/main/archive/scenes/archive_scene_rename.c": {
+    "Rename:": "Новое имя:"
+  },
+  "applications/main/archive/views/archive_browser_view.c": {
+    "Apps": "Програм.",
+    "Browser": "Файлы",
+    "Delete": "Удалить",
+    "Empty": "Пусто",
+    "Favorites": "Избран.",
+    "Infrared": "Пульты",
+    "Move": "Сдвиг",
+    "Pin": "Закреп.",
+    "RFID LF": "НЧ RFID",
+    "Rename": "Имя",
+    "Run in app": "Открыть",
+    "Unpin": "Откреп."
+  },
+  "applications/main/bad_usb/scenes/bad_usb_scene_config.c": {
+    "Keyboard Layout (global)": "Общая раскладка",
+    "Remove Pairing": "Удалить сопряжение"
+  },
+  "applications/main/bad_usb/scenes/bad_usb_scene_confirm_unpair.c": {
+    "Cancel": "Отмена",
+    "Unpair": "Удалить",
+    "\\e#Unpair the Device?\\e#\\n": "\\e#Удалить сопряжение?\\e#\\n"
+  },
+  "applications/main/bad_usb/scenes/bad_usb_scene_error.c": {
+    "Back": "Назад",
+    "Connection\\nIs Active!": "Связь\\nактивна!",
+    "Disconnect from\\nPC or phone to\\nuse this function.": "Отключите связь\\nс ПК или телефоном\\nдля продолжения.",
+    "No SD card or\\napp data found.\\nThis app will not\\nwork without\\nrequired files.": "Нет SD-карты\\nили данных.\\nБез нужных\\nфайлов запуск\\nневозможен."
+  },
+  "applications/main/bad_usb/scenes/bad_usb_scene_unpair_done.c": {
+    "Done": "Готово"
+  },
+  "applications/main/bad_usb/views/bad_usb_view.c": {
+    "(default)": "(станд.)",
+    "Cancel": "Отмена",
+    "Config": "Настр.",
+    "Connect": "Нет",
+    "ERROR": "ОШИБКА",
+    "ERROR:": "ОШИБКА:",
+    "End": "Конец",
+    "File": "Файл",
+    "Layout": "Язык",
+    "Pause": "Пауза",
+    "Paused": "Пауза",
+    "Press to continue": "Нажмите для продолж.",
+    "Resume": "Далее",
+    "Run": "Пуск",
+    "Stop": "Стоп",
+    "Will run": "Старт при",
+    "delay %lus": "Пауза %luс",
+    "line %zu": "стр. %zu",
+    "on connect": "связи",
+    "to device": "связи"
+  },
+  "applications/main/gpio/gpio_items.c": {
+    "ALL": "Все"
+  },
+  "applications/main/gpio/scenes/gpio_scene_start.c": {
+    "5V on GPIO": "5 В на GPIO",
+    "GPIO Manual Control": "Управление GPIO",
+    "OFF": "ВЫКЛ",
+    "ON": "ВКЛ",
+    "USB-UART Bridge": "Мост USB-UART"
+  },
+  "applications/main/gpio/scenes/gpio_scene_usb_uart.c": {
+    "Exit": "Выйти",
+    "Exit USB-UART?": "Выйти из USB-UART?",
+    "Stay": "Остаться"
+  },
+  "applications/main/gpio/scenes/gpio_scene_usb_uart_close_rpc.c": {
+    "Connection\\nIs Active!": "Связь\\nактивна!",
+    "Disconnect from\\nPC or phone to\\nuse this function.": "Отключите связь\\nс ПК или телефоном\\nдля продолжения."
+  },
+  "applications/main/gpio/scenes/gpio_scene_usb_uart_config.c": {
+    "Baudrate": "Скорость",
+    "DE/RE Pin": "Линия DE/RE",
+    "Host": "Хост",
+    "None": "Нет",
+    "RTS/DTR Pins": "RTS/DTR",
+    "UART Pins": "Линии UART",
+    "USB Channel": "Канал USB"
+  },
+  "applications/main/gpio/views/gpio_test.c": {
+    "GPIO Output Mode Test": "Тест выходов GPIO",
+    "Press < or > to change pin": "Выбор вывода: < и >"
+  },
+  "applications/main/gpio/views/gpio_usb_uart.c": {
+    "B.": "Б",
+    "Baud: %lu": "Бод: %lu",
+    "Baud: ????": "Бод: ????",
+    "COM PORT:%u": "Порт COM:%u",
+    "Config": "Настр.",
+    "KiB.": "КиБ",
+    "Pin %u": "Пин %u",
+    "USB Serial": "Порт USB"
+  },
+  "applications/main/infrared/infrared_app.c": {
+    "Cannot create\\napp folder": "Ошибка создания\\nпапки",
+    "Failed to load\\n\\\"%s\\\"": "Ошибка загрузки\\n\\\"%s\\\"",
+    "Library file\\n\\\"%s\\\" can't be openned as a remote": "Не открыть как пульт\\nбиблиотеку \\\"%s\\\""
+  },
+  "applications/main/infrared/scenes/infrared_scene_ask_back.c": {
+    "All unsaved data\\nwill be lost!": "Несохранённые данные\\nбудут потеряны!",
+    "Exit": "Выйти",
+    "Exit to Infrared Menu?": "Выйти в ИК-меню?",
+    "Exit to Remote Menu?": "В меню пульта?",
+    "Stay": "Остаться"
+  },
+  "applications/main/infrared/scenes/infrared_scene_ask_retry.c": {
+    "All unsaved data\\nwill be lost!": "Несохранённые данные\\nбудут потеряны!",
+    "Exit": "Выйти",
+    "Retry Reading?": "Считать ещё раз?",
+    "Stay": "Остаться"
+  },
+  "applications/main/infrared/scenes/infrared_scene_debug.c": {
+    "RAW\\n%d samples\\n": "RAW\\nОтсчётов: %d\\n",
+    "Received signals\\nwill appear here": "Здесь появятся\\nпринятые сигналы"
+  },
+  "applications/main/infrared/scenes/infrared_scene_edit.c": {
+    "Add Button": "Добавить кнопку",
+    "Delete Button": "Удалить кнопку",
+    "Delete Remote": "Удалить пульт",
+    "Move Button": "Переместить кнопку",
+    "Rename Button": "Переименовать кнопку",
+    "Rename Remote": "Переименовать пульт"
+  },
+  "applications/main/infrared/scenes/infrared_scene_edit_button_select.c": {
+    "Delete Button:": "Удалить кнопку:",
+    "Rename Button:": "Переименовать кнопку:"
+  },
+  "applications/main/infrared/scenes/infrared_scene_edit_delete.c": {
+    "%s\\n with %zu buttons": "%s\\nКнопок: %zu",
+    "%s\\nRAW\\n%zu samples": "%s\\nRAW\\nОтсчётов: %zu",
+    "Cancel": "Отмена",
+    "Delete": "Удалить",
+    "Delete Button?": "Удалить кнопку?",
+    "Delete Remote?": "Удалить пульт?",
+    "Failed to delete\\n\\\"%s\\\" is too long.\\nTry to edit file from pc": "Сбой удаления\\n\\\"%s\\\" слишком длинно.\\nИсправьте файл на ПК",
+    "Failed to load\\n\\\"%s\\\"": "Ошибка загрузки\\n\\\"%s\\\"",
+    "Failed to\\ndelete %s": "Не удалось\\nудалить %s",
+    "button": "кнопку",
+    "file": "файл"
+  },
+  "applications/main/infrared/scenes/infrared_scene_edit_delete_done.c": {
+    "Deleted": "Удалено"
+  },
+  "applications/main/infrared/scenes/infrared_scene_edit_move.c": {
+    "Failed to move\\n\\\"%s\\\"": "Сбой переноса\\n\\\"%s\\\"",
+    "Failed to move\\n\\\"%s\\\" is too long.\\nTry to edit file from pc": "Сбой переноса\\n\\\"%s\\\" слишком длинно.\\nИсправьте файл на ПК"
+  },
+  "applications/main/infrared/scenes/infrared_scene_edit_rename.c": {
+    "Failed to rename\\n%s": "Не удалось\\nпереименовать %s",
+    "Failed to rename\\n\\\"%s\\\" is too long.\\nTry to edit file from pc": "Сбой смены имени\\n\\\"%s\\\" слишком длинно.\\nИсправьте файл на ПК",
+    "Name the button": "Имя кнопки",
+    "Name the remote": "Имя пульта",
+    "button": "кнопку",
+    "file": "файл"
+  },
+  "applications/main/infrared/scenes/infrared_scene_edit_rename_done.c": {
+    "Saved": "Сохранено"
+  },
+  "applications/main/infrared/scenes/infrared_scene_error_databases.c": {
+    "Function requires\\nSD card with fresh\\ndatabases.": "Нужна карта SD\\nс актуальными\\nбазами данных."
+  },
+  "applications/main/infrared/scenes/infrared_scene_gpio_settings.c": {
+    "5V on GPIO": "5 В на GPIO",
+    "Auto": "Авто",
+    "Detect": "Поиск",
+    "OFF": "ВЫКЛ",
+    "ON": "ВКЛ",
+    "Signal Output": "Выход сигнала"
+  },
+  "applications/main/infrared/scenes/infrared_scene_learn.c": {
+    "Point the remote at IR port\\nand push the button": "Направьте пульт на ИК\\nи нажмите кнопку"
+  },
+  "applications/main/infrared/scenes/infrared_scene_learn_done.c": {
+    "Saved": "Сохранено",
+    "Success!": "Готово!"
+  },
+  "applications/main/infrared/scenes/infrared_scene_learn_enter_name.c": {
+    "Failed to\\n%s": "Не удалось\\n%s",
+    "Name the button": "Имя кнопки",
+    "add signal": "добавить сигнал",
+    "create file": "создать файл"
+  },
+  "applications/main/infrared/scenes/infrared_scene_learn_success.c": {
+    "%zu samples": "Отсчётов: %zu",
+    "Retry": "Повтор",
+    "Save": "Сохр.",
+    "Send": "Пуск",
+    "Unknown": "Неизвестно"
+  },
+  "applications/main/infrared/scenes/infrared_scene_remote.c": {
+    "Edit": "Правка",
+    "Failed to load\\n\\\"%s\\\"": "Ошибка загрузки\\n\\\"%s\\\""
+  },
+  "applications/main/infrared/scenes/infrared_scene_remote_list.c": {
+    "Failed to load\\n\\\"%s\\\"": "Ошибка загрузки\\n\\\"%s\\\"",
+    "Library file\\n\\\"%s\\\" can't be openned as a remote": "Не открыть как пульт\\nбиблиотеку \\\"%s\\\""
+  },
+  "applications/main/infrared/scenes/infrared_scene_rpc.c": {
+    "Infrared": "ИК-пульты",
+    "RPC mode": "Режим RPC",
+    "emulating\\n%s": "Передача\\n%s",
+    "loaded\\n%s": "Загружен\\n%s"
+  },
+  "applications/main/infrared/scenes/infrared_scene_start.c": {
+    "Debug": "Отладка",
+    "GPIO Settings": "Настройки GPIO",
+    "Learn New Remote": "Записать новый пульт",
+    "Saved Remotes": "Сохранённые пульты",
+    "Universal Remotes": "Универсальные пульты"
+  },
+  "applications/main/infrared/scenes/infrared_scene_universal.c": {
+    "Air Conditioners": "Кондиционеры",
+    "Audio Players": "Аудиоплееры",
+    "Projectors": "Проекторы",
+    "TVs": "Телевизоры"
+  },
+  "applications/main/infrared/scenes/infrared_scene_universal_ac.c": {
+    "AC": "Климат"
+  },
+  "applications/main/infrared/scenes/infrared_scene_universal_audio.c": {
+    "Audio player": "Аудиоплеер"
+  },
+  "applications/main/infrared/scenes/infrared_scene_universal_projector.c": {
+    "Projector": "Проектор"
+  },
+  "applications/main/infrared/scenes/infrared_scene_universal_tv.c": {
+    "TV": "ТВ"
+  },
+  "applications/main/infrared/views/infrared_debug_view.c": {
+    "INFRARED monitor\\n": "ИК-монитор\\n"
+  },
+  "applications/main/infrared/views/infrared_move_view.c": {
+    "Select a Button to Move": "Выберите кнопку"
+  },
+  "applications/main/infrared/views/infrared_progress_view.c": {
+    "Paused": "Пауза",
+    "Sending...": "Передача...",
+    "pause": "пауза",
+    "resume": "далее",
+    "select": "выбор",
+    "send 1": "1 раз",
+    "stop": "стоп"
+  },
+  "applications/main/u2f/scenes/u2f_scene_error.c": {
+    "Back": "Назад",
+    "Connection\\nIs Active!": "Связь\\nактивна!",
+    "Disconnect from\\nPC or phone to\\nuse this function.": "Отключите связь\\nс ПК или телефоном\\nдля продолжения.",
+    "No SD card or\\napp data found.\\nThis app will not\\nwork without\\nrequired files.": "Нет SD-карты\\nили данных.\\nБез нужных\\nфайлов запуск\\nневозможен."
+  },
+  "applications/main/u2f/views/u2f_view.c": {
+    "Authentication successful!": "Вход выполнен!",
+    "Certificate error": "Ошибка сертификата",
+    "Connect me to computer": "Подключите к ПК",
+    "Connected!": "Подключено!",
+    "Press OK to authenticate": "OK для входа",
+    "Press OK to register": "OK для регистрации"
+  },
+  "applications/system/hid_app/scenes/hid_scene_start.c": {
+    "Bluetooth Unpairing": "Удалить пару Bluetooth",
+    "Keyboard": "Клавиатура",
+    "Keynote Vertical": "Keynote вертикально",
+    "Media": "Медиа",
+    "Mouse": "Мышь",
+    "Mouse Clicker": "Автокликер",
+    "Mouse Jiggler": "Движение мыши",
+    "TikTok Controller": "Пульт TikTok"
+  },
+  "applications/system/hid_app/scenes/hid_scene_unpair.c": {
+    "Back": "Назад",
+    "Done": "Готово",
+    "Unpair": "Удалить",
+    "Unpair the Device?": "Удалить сопряжение?"
+  },
+  "applications/system/hid_app/views/hid_keyboard.c": {
+    "Hold to exit": "Удерж. выход",
+    "Keyboard": "Клавиатура",
+    "Waiting for Connection...": "Ожидание связи..."
+  },
+  "applications/system/hid_app/views/hid_keynote.c": {
+    "Back": "Назад",
+    "Hold to exit": "Удерж.: выход",
+    "Space": "Пробел"
+  },
+  "applications/system/hid_app/views/hid_media.c": {
+    "Hold to exit": "Удерж. для выхода",
+    "Media": "Медиа"
+  },
+  "applications/system/hid_app/views/hid_mouse.c": {
+    "Hold to exit": "Удерж. для выхода",
+    "Mouse": "Мышь",
+    "Selecting...": "Выделение..."
+  },
+  "applications/system/hid_app/views/hid_mouse_clicker.c": {
+    "%d clicks/s": "%d нажат./с",
+    "Exit": "Выход",
+    "Left": "Левая",
+    "Middle": "Средняя",
+    "Mouse Clicker": "Автокликер",
+    "Right": "Правая",
+    "Start": "Пуск",
+    "Stop": "Стоп",
+    "max clicks/s": "Макс./с"
+  },
+  "applications/system/hid_app/views/hid_mouse_jiggler.c": {
+    "Exit": "Выход",
+    "Mouse Jiggler": "Движение мыши",
+    "Start": "Пуск",
+    "Stop": "Стоп"
+  },
+  "applications/system/hid_app/views/hid_tiktok.c": {
+    "Hold to exit": "Удерж. для выхода"
+  },
+  "applications/system/js_app/js_modules.c": {
+    "Go back": "Назад",
+    "Outdated Firmware": "Устаревшая прошивка",
+    "Outdated Script": "Устаревший скрипт",
+    "Run anyway": "Запустить",
+    "This script may not\\nwork as expected": "Скрипт может\\nработать со сбоями",
+    "Unsupported Feature": "Нет поддержки"
+  },
+  "applications/system/snake_game/snake_game.c": {
+    "Game Over": "Игра окончена",
+    "Score: %u": "Оч. %u"
+  },
+  "applications/system/updater/scenes/updater_scene_error.c": {
+    "Error": "Ошибка",
+    "Exit": "Выйти"
+  },
+  "applications/system/updater/scenes/updater_scene_loadcfg.c": {
+    "Cancel": "Отмена",
+    "Install": "Установ.",
+    "Invalid manifest": "Ошибка манифеста",
+    "Update": "Обновление"
+  },
+  "applications/system/updater/util/update_task.c": {
+    "Backing up configuration": "Копирование настроек",
+    "C2 FUS switch failed": "Сбой C2 в FUS",
+    "C2 Stach switch failed": "Сбой стека C2",
+    "CRC mismatch": "Ошибка CRC",
+    "Checking DFU file": "Проверка DFU",
+    "Checking radio FW": "Проверка радиомодуля",
+    "Cleaning up directories": "Очистка папок",
+    "Cleaning up files": "Очистка файлов",
+    "Core 2 busy": "Ядро 2 занято",
+    "DFU file CRC mismatch": "Ошибка CRC DFU",
+    "DFU file read error": "Сбой чтения DFU",
+    "Error": "Ошибка",
+    "Extracting resources": "Распаковка ресурсов",
+    "FS R/W error": "Ошибка ФС",
+    "FS Read error": "Чтение ФС",
+    "FUS operation failed": "Ошибка FUS",
+    "Failed to open DFU file": "Не открыть DFU",
+    "Failed to start C2": "Сбой старта C2",
+    "Flash compare error": "Ошибка сверки",
+    "Flash write error": "Сбой записи",
+    "HW Target mismatch": "Другая плата",
+    "Installing radio FW": "Установка ПО радио",
+    "Installing splashscreen": "Установка заставки",
+    "Loading update manifest": "Загрузка манифеста",
+    "Manifest load error": "Сбой манифеста",
+    "Manifest pointer error": "Указатель файла",
+    "No DFU file": "Нет файла DFU",
+    "No Radio file": "Нет файла радио",
+    "OB, report": "Ошибка OB, сообщите",
+    "Restarting...": "Перезапуск...",
+    "Restoring configuration": "Возврат настроек",
+    "SD card I/O error": "Ошибка I/O SD",
+    "Stack install: cmd error": "Сбой установки",
+    "Stack install: wait failed": "Тайм-аут запуска",
+    "Stack remove: cmd error": "Сбой удаления",
+    "Stack remove: wait failed": "Тайм-аут удаления",
+    "Stack write: error": "Ошибка записи",
+    "Uncorr. value mismatch": "Ошибка значения",
+    "Uninstalling radio FW": "Удаление ПО радио",
+    "Unknown error": "Неизв. ошибка",
+    "Validating flash": "Проверка флеш",
+    "Validating opt. bytes": "Проверка опций",
+    "Writing flash": "Запись во флеш",
+    "Writing radio FW": "Запись ПО радио",
+    "Wrong Updater HW": "Другая плата (ПО)",
+    "Wrong package version": "Версия пакета"
+  },
+  "applications/system/updater/views/updater_main.c": {
+    "UPDATING": "ОБНОВЛЕНИЕ",
+    "Update Failed!": "Сбой установки",
+    "Waiting for SD card": "Ожидание SD-карты",
+    "to retry, hold       to abort": "Повтор держ.       Отмена"
+  }
+}

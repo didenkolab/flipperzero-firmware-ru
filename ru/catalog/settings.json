@@ -1,0 +1,316 @@
+{
+  "applications/settings/about/about.c": {
+    "Product: %s\\n": "Изделие: %s\\n",
+    "Model: %s": "Модель: %s",
+    "For all compliance\\n": "Сертификаты\\n",
+    "certificates, please visit:\\n": "соответствия на сайте\\n",
+    "Unknown": "Неизвестно",
+    "Serial Number:\\n": "Серийный номер:\\n",
+    "HW Version Info:": "Версия платы:",
+    "No info\\n": "Нет данных\\n",
+    "<none>": "<нет>",
+    "FW Version Info:": "Версия прошивки:",
+    "Prev.": "Назад",
+    "Next": "Далее"
+  },
+  "applications/settings/bt_settings_app/scenes/bt_settings_scene_forget_dev_confirm.c": {
+    "Unpair All Devices?": "Забыть устройства?",
+    "All previous pairings\\nwill be lost!": "Все сопряжения\\nбудут удалены!",
+    "Cancel": "Отмена",
+    "Unpair": "Забыть"
+  },
+  "applications/settings/bt_settings_app/scenes/bt_settings_scene_forget_dev_success.c": {
+    "Done": "Успех"
+  },
+  "applications/settings/bt_settings_app/scenes/bt_settings_scene_start.c": {
+    "OFF": "Выкл",
+    "ON": "Вкл",
+    "Unpair All Devices": "Забыть все устройства",
+    "Broken": "Сбой"
+  },
+  "applications/settings/clock_settings/views/clock_settings_module.c": {
+    "Time": "Часы",
+    "Date": "Дата",
+    "Alarm": "Будильник",
+    "On": "Да",
+    "Off": "Нет"
+  },
+  "applications/settings/desktop_settings/scenes/desktop_settings_scene_favorite.c": {
+    "(   ) Apps Menu (Default)": "(   ) Меню (стандарт)",
+    "(*) Apps Menu (Default)": "(*) Меню (стандарт)",
+    "(   ) Passport (Default)": "(   ) Паспорт (стандарт)",
+    "(*) Passport (Default)": "(*) Паспорт (стандарт)",
+    "(   ) [Select App]": "(   ) [Выбор приложения]",
+    "(*) [Select App]": "(*) [Выбор приложения]",
+    "Left - Press": "Нажать влево",
+    "Left - Hold": "Удерживать влево",
+    "Right - Press": "Нажать вправо",
+    "Right - Hold": "Удерживать вправо",
+    "Down - Press": "Нажать вниз",
+    "Middle - Press": "Нажать ОК"
+  },
+  "applications/settings/desktop_settings/scenes/desktop_settings_scene_happy_mode.c": {
+    "Happy Mode": "Всегда доволен",
+    "I will never get angry at you\\nfor not spending time with me\\nas long as this mode is enabled": "В этом режиме я не буду\\nзлиться, даже если ты\\nобо мне забудешь.",
+    "Disable": "Выкл",
+    "Go back": "Назад",
+    "Keep enabled": "Оставить",
+    "Enable": "Вкл"
+  },
+  "applications/settings/desktop_settings/scenes/desktop_settings_scene_pin_auth.c": {
+    "Enter your current PIN:": "Введите текущий PIN:"
+  },
+  "applications/settings/desktop_settings/scenes/desktop_settings_scene_pin_disable.c": {
+    "Removed": "Удалён"
+  },
+  "applications/settings/desktop_settings/scenes/desktop_settings_scene_pin_error.c": {
+    "PIN mismatch!": "PIN не совпал!",
+    "Wrong PIN!": "Ошибка PIN!",
+    "Retry": "Ещё раз"
+  },
+  "applications/settings/desktop_settings/scenes/desktop_settings_scene_pin_menu.c": {
+    "Set PIN": "Задать PIN",
+    "Change PIN": "Изменить PIN",
+    "Remove PIN": "Удалить PIN",
+    "PIN Code Settings": "Настройка PIN"
+  },
+  "applications/settings/desktop_settings/scenes/desktop_settings_scene_pin_setup.c": {
+    "Enter from 4 to 10 arrows:": "Введите 4-10 стрелок:",
+    "Confirm your PIN:": "Повторите PIN:"
+  },
+  "applications/settings/desktop_settings/scenes/desktop_settings_scene_pin_setup_done.c": {
+    "Done": "Готово",
+    "PIN Activated!": "PIN включён!",
+    "Remember or write it down": "Запомните или запишите"
+  },
+  "applications/settings/desktop_settings/scenes/desktop_settings_scene_quick_apps_direction_menu.c": {
+    "Left - Press": "Нажать влево",
+    "Right - Press": "Нажать вправо",
+    "Left - Hold": "Удерживать влево",
+    "Right - Hold": "Удерживать вправо",
+    "Default Mode": "Обычный режим",
+    "Down - Press": "Нажать вниз",
+    "Middle - Press": "Нажать ОК",
+    "Dummy Mode": "Режим игрушки"
+  },
+  "applications/settings/desktop_settings/scenes/desktop_settings_scene_quick_apps_menu.c": {
+    "Default Mode": "Обычный режим",
+    "Dummy Mode": "Режим игрушки",
+    "Set Quick Access Apps": "Быстрый доступ"
+  },
+  "applications/settings/desktop_settings/scenes/desktop_settings_scene_start.c": {
+    "OFF": "Выкл",
+    "30s": "30 с",
+    "60s": "60 с",
+    "2min": "2 мин",
+    "5min": "5 мин",
+    "10min": "10 мин",
+    "ON": "Вкл",
+    "PIN Setup": "Настройка PIN",
+    "Auto Lock Time": "Блокировка",
+    "Show Clock": "Часы",
+    "Set Quick Access Apps": "Быстрый доступ",
+    "Happy Mode": "Всегда доволен"
+  },
+  "applications/settings/desktop_settings/views/desktop_settings_view_pin_setup_howto.c": {
+    "Next": "Далее",
+    "Setting Up PIN": "Настройка PIN",
+    "Prepare to use\\narrows as\\nPIN symbols": "Для ввода PIN\\nиспользуйте\\nстрелки"
+  },
+  "applications/settings/desktop_settings/views/desktop_settings_view_pin_setup_howto2.c": {
+    "Forgotten PIN can only be\\n": "Если забыли PIN, нужен\\n",
+    "reset with entire device.\\n": "полный сброс устройства.\\n",
+    "Read docs How to reset PIN.": "См. инструкцию по сбросу.",
+    "Cancel": "Отмена"
+  },
+  "applications/settings/dolphin_passport/passport.c": {
+    "Mood: Happy": "Счастлив",
+    "Mood: Ok": "Спокоен",
+    "Mood: Angry": "Сердит",
+    "Level: %hu": "Уровень %hu",
+    "Unknown": "Без имени"
+  },
+  "applications/settings/expansion_settings_app/expansion_settings_app.c": {
+    "None": "Нет",
+    "Listen UART": "Слушать UART"
+  },
+  "applications/settings/notification_settings/notification_settings_app.c": {
+    "1s": "1 с",
+    "5s": "5 с",
+    "10s": "10 с",
+    "15s": "15 с",
+    "30s": "30 с",
+    "60s": "60 с",
+    "90s": "90 с",
+    "120s": "120 с",
+    "5min": "5 мин",
+    "10min": "10 мин",
+    "30min": "30 мин",
+    "OFF": "Выкл",
+    "ON": "Вкл",
+    "LCD Contrast": "Контраст",
+    "LCD Backlight": "Подсветка",
+    "Backlight Time": "Время подсв.",
+    "LED Brightness": "Яркость LED",
+    "Volume": "Громкость",
+    "Stealth": "Тихо",
+    "Vibro": "Вибрация"
+  },
+  "applications/settings/power_settings_app/power_settings_app.c": {
+    "Power": "Питание",
+    "Battery Info": "Аккумулятор",
+    "Reboot": "Перезапуск",
+    "Power OFF": "Выключить"
+  },
+  "applications/settings/power_settings_app/scenes/power_settings_scene_power_off.c": {
+    "Turn Off Device?": "Выключить?",
+    "   I will be\\nwaiting for\\n you here...": "Буду тут\\nждать\\nтебя...",
+    "Cancel": "Отмена",
+    "Power Off": "Выключить"
+  },
+  "applications/settings/power_settings_app/scenes/power_settings_scene_reboot.c": {
+    "Reboot Type": "Перезапуск",
+    "Firmware Upgrade": "Обновление (DFU)",
+    "Reboot Flipper": "Перезапустить Flipper"
+  },
+  "applications/settings/power_settings_app/scenes/power_settings_scene_reboot_confirm.c": {
+    "Reboot to DFU Mode?": "Перейти в DFU?",
+    "Needed for device maintenance\\nor firmware upgrades": "Для обслуживания\\nи обновления прошивки",
+    "Reboot Flipper?": "Перезапуск Flipper?",
+    "May help with some firmware\\n issues": "Может помочь при\\nсбоях прошивки",
+    "Cancel": "Отмена",
+    "Reboot": "Перезапуск"
+  },
+  "applications/settings/power_settings_app/views/battery_info.c": {
+    "Yummy!": "Вкусно!",
+    "Charging at": "Зарядка",
+    "Oh no!": "Ой!",
+    "Om-nom-nom!": "Ням-ням!",
+    "Consumption is": "Расход",
+    "Charged!": "Заряжен!",
+    "Limited to": "Предел",
+    "Napping...": "Дремлю..."
+  },
+  "applications/settings/storage_settings/scenes/storage_settings_scene_benchmark.c": {
+    "Preparing Data...": "Подготовка...",
+    "Benchmarking...": "Тест SD...",
+    "%ub : W %luK ": "%uБ: З %luК ",
+    "R %luK": "Ч %luК",
+    "SD Card Not Mounted": "SD не подключена",
+    "Try to reinsert\\nor format SD\\ncard.": "Вставьте SD\\nзаново или\\nформатируйте.",
+    "Ok": "ОК"
+  },
+  "applications/settings/storage_settings/scenes/storage_settings_scene_benchmark_confirm.c": {
+    "SD Card Not Mounted": "SD не подключена",
+    "Try to reinsert\\nor format SD\\ncard.": "Вставьте SD\\nзаново или\\nформатируйте.",
+    "Ok": "ОК",
+    "Benchmark SD Card?": "Тест скорости SD?",
+    "SD will be tested in SPI\\nmode. Learn more:\\nr.flipper.net/sd_test": "Тест SD в режиме SPI.\\nПодробнее:\\nr.flipper.net/sd_test",
+    "Cancel": "Отмена",
+    "Benchmark": "Тест"
+  },
+  "applications/settings/storage_settings/scenes/storage_settings_scene_factory_reset.c": {
+    "Cancel": "Отмена",
+    "Erase": "Стереть",
+    "Confirm Factory Reset?": "Заводской сброс?",
+    "Internal storage will be erased\\ndata and settings will be lost!": "Будут удалены настройки\\nи все внутренние данные!",
+    "%ld presses left": "Нажатий осталось: %ld"
+  },
+  "applications/settings/storage_settings/scenes/storage_settings_scene_format_confirm.c": {
+    "SD Card Not Mounted": "SD не подключена",
+    "Try to reinsert\\nor format SD\\ncard.": "Вставьте SD\\nзаново или\\nформатируйте.",
+    "Ok": "ОК",
+    "Format SD Card?": "Форматировать SD?",
+    "All data will be lost!": "Все данные будут удалены!",
+    "Cancel": "Отмена",
+    "Format": "Формат"
+  },
+  "applications/settings/storage_settings/scenes/storage_settings_scene_formatting.c": {
+    "Formatting...": "Формат...",
+    "Cannot Format SD Card": "Ошибка формата SD",
+    "Formatted": "Готово",
+    "Finish": "Закрыть"
+  },
+  "applications/settings/storage_settings/scenes/storage_settings_scene_internal_info.c": {
+    "Internal Storage Error": "Сбой внутр. памяти",
+    "Name: %s\\nType: Virtual\\nTotal: %lu KiB\\nFree: %lu KiB": "Имя: %s\\nТип: виртуальный\\nВсего: %lu КиБ\\nСвободно: %lu КиБ",
+    "Unknown": "Неизвестно"
+  },
+  "applications/settings/storage_settings/scenes/storage_settings_scene_sd_info.c": {
+    "SD Card Not Mounted": "SD не подключена",
+    "Try to reinsert\\nor format SD\\ncard.": "Вставьте SD\\nзаново или\\nформатируйте.",
+    "Ok": "ОК",
+    "Label: %s\\nType: %s\\n": "Метка: %s\\nТип: %s\\n",
+    "Total: %lu KiB\\n": "Всего: %lu КиБ\\n",
+    "Total: %lu MiB\\n": "Всего: %lu МиБ\\n",
+    "Total: %lu GiB\\n": "Всего: %lu ГиБ\\n",
+    "Free: %lu KiB\\n": "Свободно: %lu КиБ\\n",
+    "Free: %lu MiB\\n": "Свободно: %lu МиБ\\n",
+    "Free: %lu GiB\\n": "Свободно: %lu ГиБ\\n"
+  },
+  "applications/settings/storage_settings/scenes/storage_settings_scene_start.c": {
+    "Mount SD Card": "Подключить SD",
+    "Unmount SD Card": "Отключить SD"
+  },
+  "applications/settings/storage_settings/scenes/storage_settings_scene_unmount_confirm.c": {
+    "Mount SD Card?": "Подключить SD?",
+    "This may turn off power\\nfor external modules": "Питание внешних модулей\\nможет отключиться",
+    "Cancel": "Отмена",
+    "Mount": "Подключить",
+    "Unmount SD Card?": "Отключить SD?",
+    "SD card will be\\nunavailable": "SD-карта станет\\nнедоступна",
+    "Unmount": "Отключить"
+  },
+  "applications/settings/storage_settings/scenes/storage_settings_scene_unmounted.c": {
+    "SD Card Mounted": "SD подключена",
+    "Flipper can use\\nSD card now.": "SD-карта\\nготова к работе.",
+    "Cannot Mount SD Card": "Сбой подключения SD",
+    "SD Card Unmounted": "SD отключена",
+    "You can remove\\nSD card now.": "Теперь можно\\nизвлечь SD.",
+    "Cannot Unmount SD Card": "Сбой отключения SD"
+  },
+  "applications/settings/storage_settings/storage_settings.c": {
+    "Storage": "Память",
+    "About Internal Storage": "Внутренняя память",
+    "About SD Card": "Сведения об SD",
+    "Unmount SD Card": "Отключить SD",
+    "Format SD Card": "Форматировать SD",
+    "Benchmark SD Card": "Тест скорости SD",
+    "Factory Reset": "Заводской сброс"
+  },
+  "applications/settings/system/system_settings.c": {
+    "Default": "Станд.",
+    "None": "Нет",
+    "Error": "Ошибка",
+    "Warning": "Предуп.",
+    "Info": "Инфо",
+    "Debug": "Отлад.",
+    "Trace": "Трасса",
+    "OFF": "Выкл",
+    "ON": "Вкл",
+    "Main": "Осн.",
+    "Tree": "Дерево",
+    "All": "Все",
+    "Metric": "Метр.",
+    "Imperial": "Англ.",
+    "24h": "24 ч",
+    "12h": "12 ч",
+    "D/M/Y": "Д/М/Г",
+    "M/D/Y": "М/Д/Г",
+    "Y/M/D": "Г/М/Д",
+    "Righty": "Правая",
+    "Lefty": "Левая",
+    "Legacy": "Старый",
+    "Detailed": "Подр.",
+    "Hand Orient": "Рука",
+    "Units": "Единицы",
+    "Time Format": "Время",
+    "Date Format": "Дата",
+    "Log Level": "Уровень лога",
+    "Log Device": "Порт лога",
+    "Log Baud Rate": "Скорость",
+    "Heap Trace": "Учёт кучи",
+    "Sleep Method": "Режим сна",
+    "File Naming": "Имена файлов"
+  }
+}
